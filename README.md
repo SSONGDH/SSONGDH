@@ -108,6 +108,12 @@
 
 <br />
 
+## 📊 GitHub Activity
+
+<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
+
+<br />
+
 ## 🛠 Tech Stack
 
 | 분야 | 기술 |
@@ -117,12 +123,6 @@
 | **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1) ![Prisma](https://img.shields.io/badge/Prisma-111827?style=flat-square&logo=prisma&logoColor=FFFFFF) |
 | **AI / Data** | ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB) ![Flask](https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=FFFFFF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-111827?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![OpenAI](https://img.shields.io/badge/OpenAI_API-111827?style=flat-square&logo=openai&logoColor=FFFFFF) ![Gemini](https://img.shields.io/badge/Gemini_API-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2) |
 | **Client / IoT** | ![Flutter](https://img.shields.io/badge/Flutter-111827?style=flat-square&logo=flutter&logoColor=02569B) ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB) ![ESP32](https://img.shields.io/badge/ESP32-111827?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-111827?style=flat-square&logo=arduino&logoColor=00878F) |
-
-<br />
-
-## 📊 GitHub Activity
-
-<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
 
 <br />
 
