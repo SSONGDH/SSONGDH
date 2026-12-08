@@ -98,6 +98,7 @@
 
 | Project | 소개 | 핵심 수치 | 구분 |
 |:---|:---|:---|:---:|
+| **CareerPilot** | 채용공고 수집부터 자소서 초안·검증·알림까지 자동화하는 취업 플랫폼 | GitOps 배포 **41초** · 검색 Recall@5 **0.48→0.71** · AWS **68개** 리소스 | 개인 프로젝트 |
 | **XROSS** | 무인점포 미결제 탐지 통합 관제 시스템 | 행동 인식 **96.7%** · 교차검증 **95.0%** · 지연 **2.6초** | 캡스톤디자인 |
 | **PASSTIME** | 세종대 교내 행사 입장권·참가비 관리 앱 | 사용자 **108명** · 참가 이력 **53건** · 단체 **4곳** | 운영 중 |
 | **Congraduation** | 세종대학교 졸업인증 사이트 | 월 로그인 방문자 **110명** · 누적 **135명** | 운영 중 |
@@ -120,7 +121,78 @@
 
 ## 🚀 Project Details
 
-### 1. XROSS · Team X-IV
+### 1. CareerPilot
+
+**채용공고 수집부터 자소서 초안, 품질 검증, 마감 알림까지 사람 손 없이 처리하는 개인 취업 자동화 플랫폼**
+
+![Deploy](https://img.shields.io/badge/GitOps_Deploy-41s-1D4F91?style=flat-square)
+![Recall](https://img.shields.io/badge/Recall%405-0.48→0.71-1D4F91?style=flat-square)
+![Failover](https://img.shields.io/badge/GPU_Failover-8s-1D4F91?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-AWS_68-2F6FAD?style=flat-square)
+
+2026년 하반기 실제 지원에 매일 쓰면서 만든 개인 프로젝트입니다. 인프라와 AI 양쪽을 기준선과 비교한 수치로 기록했고, 결과가 나빴던 실험도 그대로 남겼습니다.
+
+| 항목 | 내용 |
+|:---|:---|
+| 구분 | 개인 프로젝트 · 2026 하반기 · 16주 계획 완료 후 개선 중 |
+| 역할 | 기획 · 백엔드 · AI · 인프라 전부 (1인) |
+| 규모 | 설계 결정(ADR) 14개 · 병합 PR 60개 이상 |
+
+```mermaid
+flowchart LR
+    A["공고 수집<br/>매일 06:00"] --> B["대상 선별<br/>규칙 + LLM"]
+    B --> C["자소서 초안<br/>LangGraph"]
+    C --> D["품질 검증<br/>문장별 근거 대조"]
+    D --> E["알림<br/>마감 D-7·3·1"]
+```
+
+**인프라**
+
+- **Kubernetes + Argo CD GitOps**: 푸시만 하면 41초 안에 반영 (손 배포 4.5~5.6분 → 손댈 일 0회)
+- **Istio ambient STRICT mTLS**: sidecar 방식(2~4GB) 대신 추가 메모리 200MB, waypoint로 gRPC·HTTP 카나리 분배
+- **Redis Streams + DLQ + KEDA**: 비동기 워커는 평소 0대, 작업이 쌓이면 자동 확장
+- **Terraform (AWS 리소스 68개)**: 전체 환경을 6분 44초에 재현, GitHub OIDC · Secrets Manager + IRSA
+- **GPU 스팟**: g5 스팟에서 QLoRA 학습과 vLLM 서빙, 스팟 회수 시 8초 만에 자동 전환 (요청 176건 실패 0건)
+- **관측·장애 실험**: Prometheus · Grafana · Loki, Chaos Mesh 4종으로 장애 탐지 알림 0/4 → 3/4
+
+**AI**
+
+- **LangGraph 생성 엔진**: 문항 분석 → 경험 검색 → 계획 → 작성 → 규칙 점검·수정
+- **경험 검색**: pgvector + BM25 혼합 검색, e5 임베딩 파인튜닝으로 Recall@5 0.478 → 0.708
+- **3층 평가와 PR 게이트**: 규칙 · 사실성 · 품질을 고정 50문항으로 채점, 점수가 떨어지는 변경은 병합 전에 차단 (나쁜 변경 2건 차단)
+- **사실성 검증기**: 문장마다 경험 근거와 대조, 정확도 87.1% → 92.4% (오탐 30 → 8건)
+- **AI Gateway (LiteLLM)**: 예산 · semantic cache · 자동 전환, 이달 LLM 비용 정가 $27.59 → 청구 추정 $1.38
+- **QLoRA 증류**: 상용 모델 답을 작은 모델로 증류, 품질 유지율 0.88 · 0.92 · 0.91 (지연은 10배 느려진 것도 기록)
+
+<details>
+<summary><b>성능 지표 · 기술 스택 상세</b></summary>
+
+<br />
+
+| 지표 | 처음 | 지금 |
+|:---|:---:|:---:|
+| 평가 종합 점수 (고정 50문항) | 77.5 ± 1.6 | **80.4 ± 1.4** |
+| 경험 검색 Recall@5 / MRR | 0.478 / 0.481 | **0.708 / 0.789** |
+| 사실성 검증기 정확도 | 87.1% | **92.4%** |
+| 공고 선별 정밀도 | 61.0% | **91.3~92.8%** |
+| 배포 | 손으로 4.5~5.6분 | **푸시만, 41초** |
+| 부하 (백엔드 1개) | - | **583 req/s, p95 24ms** |
+| 단순 프롬프트 대비 1:1 승률 | 34% | **51%** (이긴다고 말하지 않음) |
+
+| 영역 | 기술 |
+|:---|:---|
+| 배포·운영 | Kubernetes (kind · k3s · EKS 검증) · Helm · Argo CD · KEDA |
+| 메시·관측 | Istio ambient · Envoy Gateway · Prometheus · Grafana · Loki · Chaos Mesh |
+| 클라우드 | AWS · Terraform · GitHub OIDC · Secrets Manager + IRSA · ECR · S3 · SQS |
+| AI 플랫폼 | LiteLLM AI Gateway · MCP 서버 · MLflow · Langfuse |
+| 생성·학습 | LangGraph · pgvector · BM25 · 임베딩 파인튜닝 · QLoRA · TEI · vLLM |
+| 앱 | Spring Boot · Flyway · Python · FastAPI · Redis Streams · PostgreSQL · React |
+
+</details>
+
+<br />
+
+### 2. XROSS · Team X-IV
 
 **CCTV 너머, 결제까지 검증하는 무인점포 통합 관제 시스템**
 
@@ -222,7 +294,7 @@ AI는 감지와 후보 생성만 맡고, 최종 미결제 판정은 서버가 �
 
 <br />
 
-### 2. PASSTIME
+### 3. PASSTIME
 
 **세종대학교 교내 행사 입장권·참가비 관리 앱**
 
@@ -293,7 +365,7 @@ flowchart LR
 
 <br />
 
-### 3. Congraduation
+### 4. Congraduation
 
 **세종대학교 졸업인증 사이트**
 
@@ -339,7 +411,7 @@ flowchart LR
 
 <br />
 
-### 4. FinCue
+### 5. FinCue
 
 **소비 분석 기반 금융상품·카드 추천 서비스**
 
@@ -392,7 +464,7 @@ flowchart LR
 
 <br />
 
-### 5. 나만의 냉장고
+### 6. 나만의 냉장고
 
 **비지도 학습 기반 레시피 추천 앱**
 
