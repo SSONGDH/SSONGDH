@@ -522,12 +522,6 @@ flowchart LR
 
 <br />
 
-## 📊 GitHub Activity
-
-<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
-
-<br />
-
 ## 📜 Certifications
 
 | 자격증 | 취득 |
@@ -537,3 +531,9 @@ flowchart LR
 | 정보처리기능사 | 2023 |
 | 네트워크관리사 2급 | 2021 |
 | 인명구조요원 | 2021 |
+
+<br />
+
+## 📊 GitHub Activity
+
+<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
