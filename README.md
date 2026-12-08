@@ -210,7 +210,7 @@ flowchart LR
 | 과목 · 기간 | 2026-1 세종대학교 캡스톤디자인 · 2026.03.03 ~ 2026.06.19 (16주) |
 | 팀 | X-IV (4명) · 협력기업 씨에스리 |
 | 내 역할 | **팀장** · POS 연동 · 무게 센서·경고음 IoT · 결제 비교 로직 · 학습 데이터 수집·라벨링 |
-| 수상 | 창의설계경진대회 대상 · WITHUS SMART Tournament 대상 · In-Jeju Challenge 대상(도지사상) |
+| 수상 | 대상 4회: 창의설계경진대회 · WITHUS SMART Tournament · In-Jeju Challenge(도지사상) · 세종대학교 창업아이템 경진대회<br />AI·SW 인재 페스티벌 우수작품 경진대회 한국정보과학회장상 |
 
 ```mermaid
 flowchart LR
