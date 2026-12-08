@@ -536,4 +536,6 @@ flowchart LR
 
 ## 📊 GitHub Activity
 
-<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
+<div align="center">
+<img src="./assets/github-metrics.svg" width="70%" alt="GitHub metrics" />
+</div>
