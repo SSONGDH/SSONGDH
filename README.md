@@ -120,6 +120,12 @@
 
 <br />
 
+## 📊 GitHub Activity
+
+<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
+
+<br />
+
 ## 🚀 Project Details
 
 ### 1. CareerPilot
