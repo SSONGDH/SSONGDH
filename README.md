@@ -27,15 +27,56 @@
 
 ## 🏆 Awards
 
-| 대회 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;결과&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 수여 기관 | 일자 |
-|:---|:---:|:---|:---:|
-| [2026 AI·SW 인재 페스티벌]<br />AI·SW중심대학 우수작품 경진대회 | **한국정보<br />과학회장상** | 정보통신기획평가원 ·<br />AI·SW중심대학협의회 | 2026.11.25 |
-| 2026 세종대학교 창업아이템 경진대회 | **대상** | 세종대학교 | 2026.10.20 |
-| 사물인터넷 혁신융합대학 In-Jeju Challenge | **대상** | 제주특별자치도 | 2026.08.06 |
-| WITHUS 프로그램 SMART Tournament | **대상** | 사물인터넷 혁신융합대학사업단 | 2026.07.16 |
-| 제21회 창의설계경진대회 | **대상** | 세종대학교 소프트웨어중심대학사업단 | 2026.06.12 |
-| 세종대학교 제13회 SW·AI 해커톤 | **은상** | 세종대학교 | 2025.12.24 |
-| 세종대학교 제12회 SW·AI 해커톤 | **장려상** | 세종대학교 | 2025.06.26 |
+<table>
+  <tr>
+    <th align="left" width="42%">대회</th>
+    <th align="center" width="18%">결과</th>
+    <th align="left" width="28%">수여 기관</th>
+    <th align="center" width="12%">일자</th>
+  </tr>
+  <tr>
+    <td>[2026 AI·SW 인재 페스티벌]<br />AI·SW중심대학 우수작품 경진대회</td>
+    <td align="center"><b>한국정보<br />과학회장상</b></td>
+    <td>정보통신기획평가원 ·<br />AI·SW중심대학협의회</td>
+    <td align="center">2026.11.25</td>
+  </tr>
+  <tr>
+    <td>2026 세종대학교 창업아이템 경진대회</td>
+    <td align="center"><b>대상</b></td>
+    <td>세종대학교</td>
+    <td align="center">2026.10.20</td>
+  </tr>
+  <tr>
+    <td>사물인터넷 혁신융합대학 In-Jeju Challenge</td>
+    <td align="center"><b>대상</b></td>
+    <td>제주특별자치도</td>
+    <td align="center">2026.08.06</td>
+  </tr>
+  <tr>
+    <td>WITHUS 프로그램 SMART Tournament</td>
+    <td align="center"><b>대상</b></td>
+    <td>사물인터넷 혁신융합대학사업단</td>
+    <td align="center">2026.07.16</td>
+  </tr>
+  <tr>
+    <td>제21회 창의설계경진대회</td>
+    <td align="center"><b>대상</b></td>
+    <td>세종대학교 소프트웨어중심대학사업단</td>
+    <td align="center">2026.06.12</td>
+  </tr>
+  <tr>
+    <td>세종대학교 제13회 SW·AI 해커톤</td>
+    <td align="center"><b>은상</b></td>
+    <td>세종대학교</td>
+    <td align="center">2025.12.24</td>
+  </tr>
+  <tr>
+    <td>세종대학교 제12회 SW·AI 해커톤</td>
+    <td align="center"><b>장려상</b></td>
+    <td>세종대학교</td>
+    <td align="center">2025.06.26</td>
+  </tr>
+</table>
 
 <br />
 
