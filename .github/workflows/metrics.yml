@@ -16,7 +16,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: assets/github-metrics.svg
           template: classic
-          config_display: large
+          config_display: regular
           config_timezone: Asia/Seoul
           base: header, activity, community, repositories, metadata
           plugin_isocalendar: yes
