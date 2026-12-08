@@ -108,12 +108,6 @@
 
 <br />
 
-## 📊 GitHub Activity
-
-<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
-
-<br />
-
 ## 🛠 Tech Stack
 
 | 분야 | 기술 |
@@ -525,6 +519,12 @@ flowchart LR
 </details>
 
 🔗 [Backend](https://github.com/SSONGDH/My_Own_Refrigerator_Backend) · [AI](https://github.com/SSONGDH/My_Own_Refrigerator_AI)
+
+<br />
+
+## 📊 GitHub Activity
+
+<img src="./assets/github-metrics.svg" width="100%" alt="GitHub metrics" />
 
 <br />
 
