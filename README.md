@@ -921,427 +921,362 @@ flowchart LR
 
 ## 🧰 Tech Stack 상세
 
-> 프로젝트에서 실제로 써 본 기술만 정리했습니다. 각 항목을 누르면 **개념 · 주요 기능 · 장단점 · 구현 경험**이 펼쳐집니다.
+<sub>👍 장점 · 👎 단점 · 🛠 프로젝트에서 실제로 쓴 방법과 결과</sub>
 
 ### ☁️ Infra · DevOps
 
-<details>
-<summary><b>Kubernetes</b> · 컨테이너 오케스트레이션</summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Kubernetes-111827?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 여러 컨테이너를 선언한 상태(Deployment, Service 등)대로 배치·복구·확장해 주는 오케스트레이터 |
-| **주요 기능** | 자동 복구(self-healing) · 롤링 업데이트 · 서비스 디스커버리 · HPA 오토스케일링 · probe 기반 헬스체크 |
-| **장점** | 환경이 달라도 같은 매니페스트로 재현되고, 장애 난 Pod를 사람 손 없이 다시 띄움 |
-| **단점** | 학습 곡선이 높고, 컨트롤 플레인·애드온 자체가 메모리와 비용을 먹음 (EKS는 컨트롤 플레인만 시간당 $0.10) |
-| **구현 경험** | **CareerPilot** 17개 서비스를 로컬 kind(10GB 메모리)에서 매일 운영 · 운영 클러스터는 EC2 스팟 k3s · EKS는 검증할 때만 43분(약 200원) 띄움 · Postgres liveness 시간 초과 재시작을 probe·CPU 요청 조정으로 0회로 |
+<sub>선언한 상태대로 컨테이너를 배치·복구·확장하는 오케스트레이터</sub>
 
-</details>
+<b>👍</b> 장애 난 Pod를 사람 없이 다시 띄우고, 어디서든 같은 매니페스트로 재현<br />
+<b>👎</b> 학습 곡선이 높고 컨트롤 플레인 자체가 비용 (EKS 시간당 $0.10)<br />
+<b>🛠</b> <b>CareerPilot</b> 17개 서비스를 로컬 kind(10GB)에서 매일 운영 · 운영은 EC2 스팟 k3s · EKS는 검증만 43분(약 200원)
 
-<details>
-<summary><b>Helm · Argo CD (GitOps)</b> · 선언형 배포</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Argo_CD-111827?style=for-the-badge&logo=argo&logoColor=EF7B4D" alt="Argo CD" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | Helm은 매니페스트를 값으로 찍어내는 패키지 도구, Argo CD는 Git에 적힌 상태와 클러스터를 계속 맞춰 주는 GitOps 컨트롤러 |
-| **주요 기능** | App of Apps 구조 · 자동 동기화(sync) · drift 감지 · `git revert`로 롤백 |
-| **장점** | 배포 기록이 Git 커밋으로 남고, 사람이 `kubectl`을 직접 칠 일이 없어짐 |
-| **단점** | 저장소가 둘(앱·설정)로 나뉘어 관리 포인트가 늘고, 동기화 지연·권한(배포 키) 설계가 필요 |
-| **구현 경험** | **CareerPilot** 설정 저장소를 분리하고 CI가 `versions.yaml`만 고쳐 커밋 → Argo CD가 **41초** 안에 반영 (손 배포 4.5~5.6분 → 손댈 일 0회) · 저장소별 SSH 배포 키로 권한 최소화 |
+<sub>Git에 적힌 상태와 클러스터를 계속 맞춰 주는 GitOps 컨트롤러 (+ Helm 차트)</sub>
 
-</details>
+<b>👍</b> 배포 기록이 커밋으로 남고 롤백은 <code>git revert</code> 한 번<br />
+<b>👎</b> 앱·설정 저장소가 나뉘어 관리 포인트와 배포 키 설계가 늘어남<br />
+<b>🛠</b> <b>CareerPilot</b> CI가 버전만 커밋하면 <b>41초</b> 안에 반영 · 손 배포 4.5~5.6분 → 손댈 일 0회
 
-<details>
-<summary><b>Terraform</b> · IaC</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Terraform-111827?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 클라우드 리소스를 HCL 코드로 선언하고 plan → apply로 변경을 적용하는 Infrastructure as Code 도구 |
-| **주요 기능** | 상태(state) 파일 · 모듈 · plan 미리보기 · destroy/apply로 환경 재현 |
-| **장점** | 콘솔 클릭 없이 같은 환경을 반복해서 만들고 지울 수 있어 비용 관리에 유리 |
-| **단점** | state 관리(잠금·유실)를 잘못하면 실제 리소스와 어긋나고, 일부 리소스는 삭제 순서 의존성이 있음 |
-| **구현 경험** | **CareerPilot** AWS 리소스 **68개**(VPC · ECR · S3+CloudFront · SQS+DLQ · GitHub OIDC)를 모듈 7개로 관리, 전체 삭제 후 재구성 **6분 44초** · NAT 게이트웨이를 빼서 월 약 $32 절약 · Terraform 1.10 S3 자체 잠금으로 DynamoDB 제거 |
+<sub>클라우드 리소스를 코드로 선언하고 plan → apply로 적용하는 IaC 도구</sub>
 
-</details>
+<b>👍</b> 같은 환경을 반복해서 만들고 지울 수 있어 비용 관리에 유리<br />
+<b>👎</b> state 잠금·유실 관리가 필요하고 삭제 순서 의존성이 있음<br />
+<b>🛠</b> <b>CareerPilot</b> AWS 리소스 <b>68개</b> · 전체 재구성 <b>6분 44초</b> · NAT 제거로 월 약 $32 절약
 
-<details>
-<summary><b>Istio (ambient mode)</b> · 서비스 메시</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Istio-111827?style=for-the-badge&logo=istio&logoColor=466BB0" alt="Istio" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 서비스 간 통신을 앱 코드 수정 없이 암호화·라우팅·관측하는 서비스 메시. ambient는 Pod마다 sidecar를 붙이지 않고 노드 단위 ztunnel + 필요한 곳에만 waypoint를 둠 |
-| **주요 기능** | mTLS 자동 적용 · L7 트래픽 분배(카나리) · 서비스 간 지표 수집 |
-| **장점** | sidecar 방식보다 메모리가 훨씬 적고 Pod 재시작 없이 메시 편입 가능 |
-| **단점** | L7 기능은 waypoint를 붙인 곳에서만 동작하고, NetworkPolicy에 HBONE(15008) 포트를 따로 열어야 함 |
-| **구현 경험** | **CareerPilot** 남은 메모리 1.9GB에서 sidecar 40개(2~4GB) 대신 ambient로 추가 메모리 **약 200MB** · STRICT mTLS · waypoint로 모델 트래픽 10% 카나리(실측 9.3%, 오류 0) |
+<sub>앱 수정 없이 서비스 간 통신을 암호화·라우팅하는 서비스 메시 (ambient 모드)</sub>
 
-</details>
+<b>👍</b> sidecar 없이 노드 단위로 붙어 메모리가 훨씬 적음<br />
+<b>👎</b> L7 기능은 waypoint를 붙인 곳에서만, HBONE 15008 포트 개방 필요<br />
+<b>🛠</b> <b>CareerPilot</b> sidecar 2~4GB 대신 <b>약 200MB</b>로 STRICT mTLS · 카나리 10%(실측 9.3%, 오류 0)
 
-<details>
-<summary><b>KEDA · Redis Streams</b> · 이벤트 기반 오토스케일링</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/KEDA_%C2%B7_Redis_Streams-111827?style=for-the-badge&logo=redis&logoColor=FF4438" alt="KEDA · Redis Streams" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | Redis Streams는 소비자 그룹을 지원하는 로그형 메시지 큐, KEDA는 큐 길이 같은 외부 지표로 Pod 수를 0까지 늘리고 줄이는 오토스케일러 |
-| **주요 기능** | 소비자 그룹 · ACK/재처리 · DLQ · scale-to-zero |
-| **장점** | 작업이 없을 때 워커를 0개로 두어 자원을 아끼고, 쌓이면 자동으로 늘어남 |
-| **단점** | 0 → 1 기동 시간(콜드 스타트)만큼 첫 작업이 늦어짐 |
-| **구현 경험** | **CareerPilot** 큐가 비어도 늘 떠 있던 워커 6개를 평소 0개로 · 0 → 1 준비 17초 · 기업 분석 165초 → **49초** · 큐 1만 건 처리 64초 → 26초(처리기 3개) |
+<sub>큐 길이 같은 외부 지표로 Pod를 0개까지 늘리고 줄이는 오토스케일러 + 로그형 큐</sub>
 
-</details>
+<b>👍</b> 작업이 없으면 워커 0개, 쌓이면 자동 확장<br />
+<b>👎</b> 0 → 1 기동 시간만큼 첫 작업이 늦어짐<br />
+<b>🛠</b> <b>CareerPilot</b> 늘 떠 있던 워커 6개를 평소 0개로 · 기업 분석 165초 → <b>49초</b>
 
-<details>
-<summary><b>Prometheus · Grafana · Loki · Chaos Mesh</b> · 관측 · 장애 실험</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Prometheus_%C2%B7_Grafana-111827?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus · Grafana" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | Prometheus는 지표 수집·알림 규칙, Grafana는 대시보드, Loki는 로그 저장, Chaos Mesh는 Pod 종료·지연 같은 장애를 일부러 주입하는 도구 |
-| **주요 기능** | PromQL 알림 → Alertmanager → Discord · 라벨 기반 로그 검색 · 장애 시나리오 주입 |
-| **장점** | 장애를 사람이 보러 가기 전에 알 수 있고, 알림이 실제로 울리는지 실험으로 검증 가능 |
-| **단점** | 지표만 많이 모으면 정작 장애를 못 잡는 알림이 생김 → 실험으로 검증해야 함 |
-| **구현 경험** | **CareerPilot** 장애 4종을 주입해 기존 5xx 알림이 **0/4**로 하나도 안 울리는 것을 발견 → 지연·서비스 불가·DB 연결 알림 추가로 **3/4**, 46~112초 안에 탐지 · Promtail 지원 종료로 Grafana Alloy 채택 |
+<sub>지표 수집·알림(Prometheus), 대시보드(Grafana), 로그(Loki), 장애 주입(Chaos Mesh)</sub>
 
-</details>
+<b>👍</b> 사람이 보러 가기 전에 장애를 알고, 알림을 실험으로 검증 가능<br />
+<b>👎</b> 지표만 많으면 정작 장애를 못 잡는 알림이 생김<br />
+<b>🛠</b> <b>CareerPilot</b> 장애 4종 주입으로 알림 <b>0/4 → 3/4</b> · 46~112초 안에 탐지
 
-<details>
-<summary><b>Docker</b> · 컨테이너</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 애플리케이션과 실행 환경을 이미지로 묶어 어디서나 같은 방식으로 실행하는 컨테이너 플랫폼 |
-| **주요 기능** | Dockerfile 빌드 · 레이어 캐시 · Docker Compose로 여러 컨테이너 구성 · 볼륨 |
-| **장점** | "내 PC에서는 되는데" 문제를 줄이고, DB 같은 의존 서비스를 명령 한 줄로 띄움 |
-| **단점** | 이미지가 커지면 빌드·전송이 느려지고, 데이터는 볼륨을 따로 관리해야 함 |
-| **구현 경험** | **PASSTIME** MongoDB를 Compose + 볼륨으로 운영 · **CareerPilot** 서비스 이미지 7개 빌드, Compose에서 kind로 이전 · 큰 이미지 적재 중 Docker가 멈춘 장애를 회고로 기록 |
+<sub>앱과 실행 환경을 이미지로 묶어 어디서나 같게 실행하는 컨테이너 플랫폼</sub>
 
-</details>
+<b>👍</b> DB 같은 의존 서비스를 명령 한 줄로 띄움<br />
+<b>👎</b> 이미지가 크면 빌드·전송이 느려지고 데이터는 볼륨으로 따로 관리<br />
+<b>🛠</b> <b>PASSTIME</b> MongoDB를 Compose + 볼륨으로 운영 · <b>CareerPilot</b> 이미지 7개 빌드, Compose → kind 이전
 
-<details>
-<summary><b>PM2 · GitHub Webhook</b> · Node.js 프로세스 운영</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/PM2-111827?style=for-the-badge&logo=pm2&logoColor=2B037A" alt="PM2" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | PM2는 Node.js 프로세스를 데몬으로 띄우고 죽으면 다시 살리는 프로세스 매니저, Webhook은 GitHub push 이벤트를 서버로 보내는 HTTP 호출 |
-| **주요 기능** | 자동 재시작 · 로그 관리 · `pm2 restart`로 재기동 |
-| **장점** | 서버 한 대 규모에서 쿠버네티스 없이도 가볍게 운영·자동 배포 가능 |
-| **단점** | 단일 서버라 서버 자체 장애에는 무력하고, cluster 모드에서는 cron 같은 작업이 중복 실행될 수 있음 |
-| **구현 경험** | **PASSTIME** push → Webhook → `git pull` → `pm2 restart`로 자동 배포 · cluster 모드에서는 node-cron 작업이 중복 실행될 수 있어 스케줄러 인스턴스를 하나로 두도록 문서화 |
+<sub>Node.js 프로세스를 데몬으로 띄우고 죽으면 다시 살리는 프로세스 매니저</sub>
 
-</details>
+<b>👍</b> 서버 한 대 규모에서 쿠버네티스 없이 가볍게 운영<br />
+<b>👎</b> 단일 서버 장애에 무력하고 cluster 모드에서 cron이 중복 실행될 수 있음<br />
+<b>🛠</b> <b>PASSTIME</b> GitHub push → Webhook → <code>git pull</code> → <code>pm2 restart</code> 자동 배포
 
-<details>
-<summary><b>GitHub Actions</b> · CI/CD</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 저장소 이벤트(push, PR, 스케줄)에 맞춰 워크플로를 실행하는 GitHub 내장 CI/CD |
-| **주요 기능** | 매트릭스 빌드 · 시크릿 · OIDC로 클라우드 인증 · 스케줄 실행 |
-| **장점** | 저장소와 한 곳에서 관리되고, OIDC로 장기 액세스 키 없이 AWS에 배포 가능 |
-| **단점** | 무거운 작업(GPU·대용량 이미지)은 기본 러너에서 느리거나 불가능 |
-| **구현 경험** | **CareerPilot** 이미지 빌드 → ECR 푸시 → GitOps 버전 커밋 · PR마다 고정 50문항으로 품질을 채점해 기준선 대비 떨어지면 병합 차단(나쁜 변경 2건 차단) · 이 프로필의 GitHub 지표 이미지도 매일 Actions로 생성 |
+<sub>push·PR·스케줄에 맞춰 워크플로를 실행하는 GitHub 내장 CI/CD</sub>
 
-</details>
+<b>👍</b> OIDC로 장기 액세스 키 없이 AWS에 배포<br />
+<b>👎</b> GPU·대용량 작업은 기본 러너에서 어려움<br />
+<b>🛠</b> <b>CareerPilot</b> 빌드 → ECR → GitOps 커밋 · PR마다 품질 채점해 나쁜 변경 <b>2건 차단</b>
 
-<details>
-<summary><b>Vercel</b> · 프론트엔드 배포</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | Git 저장소를 연결하면 빌드·배포·CDN까지 자동으로 해 주는 프론트엔드 호스팅 플랫폼 |
-| **주요 기능** | push마다 자동 배포 · PR 미리보기 URL · 리버스 프록시(rewrites) |
-| **장점** | 서버 관리 없이 정적 사이트를 바로 운영 |
-| **단점** | 백엔드처럼 오래 도는 서버나 상태 저장 작업에는 맞지 않음 |
-| **구현 경험** | **Congraduation** React 프론트엔드를 Vercel로 운영 (월 로그인 방문자 110명) |
+<sub>Git 연결만으로 빌드·배포·CDN까지 해 주는 프론트엔드 호스팅</sub>
 
-</details>
+<b>👍</b> 서버 관리 없이 push마다 자동 배포<br />
+<b>👎</b> 오래 도는 서버·상태 저장 작업에는 맞지 않음<br />
+<b>🛠</b> <b>Congraduation</b> React 프론트엔드 운영 (월 로그인 방문자 110명)
 
+</td>
+</tr>
+</table>
 
 ### ⚙️ Backend
 
-<details>
-<summary><b>Node.js · Express</b> · JavaScript 서버</summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Node.js_%C2%B7_Express-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js · Express" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 이벤트 루프 기반의 비동기 JavaScript 런타임(Node.js)과 그 위의 최소한의 웹 프레임워크(Express) |
-| **주요 기능** | 미들웨어 체인 · 라우팅 · 비동기 I/O |
-| **장점** | 가볍고 빠르게 API를 만들 수 있고, JSON을 다루는 모바일 앱 백엔드와 잘 맞음 |
-| **단점** | 구조를 강제하지 않아 규모가 커지면 폴더·에러 처리 규칙을 직접 정해야 함, CPU 작업에 약함 |
-| **구현 경험** | **PASSTIME** 백엔드 단독 개발(커밋 228개) · controller / service / model / middleware 계층 분리 · 인증 미들웨어로 39개 파일의 중복 인증 코드 정리 |
+<sub>이벤트 루프 기반 비동기 JS 런타임 + 최소한의 웹 프레임워크</sub>
 
-</details>
+<b>👍</b> 가볍고 빠르게 JSON API를 만들 수 있음<br />
+<b>👎</b> 구조를 강제하지 않아 규칙을 직접 정해야 함<br />
+<b>🛠</b> <b>PASSTIME</b> 백엔드 단독 개발(커밋 228개) · 인증 미들웨어로 39개 파일 중복 코드 정리
 
-<details>
-<summary><b>NestJS · Prisma</b> · TypeScript 서버</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/NestJS_%C2%B7_Prisma-111827?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS · Prisma" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 모듈·DI 구조를 강제하는 TypeScript 서버 프레임워크(NestJS)와 스키마 기반 타입 안전 ORM(Prisma) |
-| **주요 기능** | 모듈 · 의존성 주입 · Guard/Pipe · 스키마 마이그레이션 · 타입 자동 생성 |
-| **장점** | 팀 프로젝트에서 구조가 통일되고, DB 스키마와 코드 타입이 어긋나지 않음 |
-| **단점** | 보일러플레이트가 많고 작은 서비스에는 무거움 |
-| **구현 경험** | **XROSS** 서버에서 결제 비교 로직 담당 · 가상 장바구니와 POS 결제를 SKU·수량으로 비교해 결제 불일치와 미결제 퇴장을 분리 판정 |
+<sub>모듈·DI 구조를 강제하는 TS 프레임워크 + 스키마 기반 타입 안전 ORM</sub>
 
-</details>
+<b>👍</b> 팀 프로젝트에서 구조가 통일되고 DB와 코드 타입이 어긋나지 않음<br />
+<b>👎</b> 보일러플레이트가 많아 작은 서비스엔 무거움<br />
+<b>🛠</b> <b>XROSS</b> 가상 장바구니와 POS 결제를 SKU·수량으로 비교해 불일치·미결제 퇴장 판정
 
-<details>
-<summary><b>Spring Boot</b> · Java 서버</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Spring_Boot-111827?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 자동 설정과 내장 서버로 Spring 애플리케이션을 바로 실행하게 해 주는 Java 백엔드 프레임워크 |
-| **주요 기능** | Spring Security · Spring Data JPA/MongoDB · 트랜잭션 · 테스트 지원 · Flyway 마이그레이션 |
-| **장점** | 타입·트랜잭션·테스트가 탄탄해 규칙이 많은 도메인(졸업요건, 금융 데이터)에 적합 |
-| **단점** | 기동이 느리고 메모리를 많이 씀, 설정이 숨어 있어 문제 원인 추적이 어려울 때가 있음 |
-| **구현 경험** | **Congraduation** 공학인증(ABEEK) 판정·이수체계도·인증·통계 API (커밋 117개) · **FinCue** 금융 데이터 동기화·추천 · **나만의 냉장고** API · **CareerPilot** 트랜잭션 API |
+<sub>자동 설정·내장 서버로 바로 실행되는 Java 백엔드 프레임워크</sub>
 
-</details>
+<b>👍</b> 타입·트랜잭션·테스트가 탄탄해 규칙 많은 도메인에 적합<br />
+<b>👎</b> 기동이 느리고 메모리를 많이 씀<br />
+<b>🛠</b> <b>Congraduation</b> 공학인증 판정·이수체계도 API(커밋 117개) · <b>FinCue</b> · <b>나만의 냉장고</b>
 
-<details>
-<summary><b>JWT</b> · 토큰 인증</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/JWT-111827?style=for-the-badge&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 서명된 JSON 토큰에 사용자 정보를 담아, 서버가 세션 저장 없이 요청을 인증하는 방식 |
-| **주요 기능** | 서명 검증 · 만료 시간 · 클레임(역할, 버전) |
-| **장점** | 서버가 상태를 들고 있지 않아 확장이 쉽고, 앱·웹 모두에서 동일하게 사용 |
-| **단점** | 발급한 토큰을 중간에 취소하기 어려움 → 폐기 목록이나 세션 버전이 따로 필요 |
-| **구현 경험** | **PASSTIME** 학교 SSO는 로그인 때만 확인하고 자체 JWT(1일, `sessionVersion`) 발급 · **Congraduation** 로그아웃 시 토큰 SHA-256 해시를 폐기 목록에 저장해 즉시 무효화 · **FinCue** 카카오 OAuth2 로그인 후 JWT 발급 |
+<sub>서명된 토큰으로 서버가 세션 없이 요청을 인증하는 방식</sub>
 
-</details>
+<b>👍</b> 서버가 상태를 갖지 않아 확장이 쉬움<br />
+<b>👎</b> 발급한 토큰을 중간에 취소하기 어려움<br />
+<b>🛠</b> <b>PASSTIME</b> SSO → 자체 JWT 전환 · <b>Congraduation</b> 로그아웃 시 토큰 해시를 폐기 목록에 저장해 즉시 무효화
 
-<details>
-<summary><b>Firebase Cloud Messaging</b> · 푸시 알림</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Firebase-111827?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | iOS·Android에 하나의 API로 푸시 알림을 보내는 Google 메시징 서비스 |
-| **주요 기능** | 기기 토큰 단위 전송 · Android `tag` / APNs `collapse-id`로 알림 합치기 |
-| **장점** | 플랫폼별 푸시 서버를 따로 다루지 않아도 됨 |
-| **단점** | 토큰이 바뀌거나 한 기기를 여러 계정이 쓰면 중복·누락이 생기기 쉬움 |
-| **구현 경험** | **PASSTIME** 납부 승인·환불·행사 1시간 전 알림 · 사용자별 발송 기록과 기기 토큰 정리로 중복 발송 해결 (아래 트러블슈팅) |
+<sub>iOS·Android에 API 하나로 푸시를 보내는 FCM</sub>
 
-</details>
+<b>👍</b> 플랫폼별 푸시 서버를 따로 다루지 않아도 됨<br />
+<b>👎</b> 토큰 변경·다중 계정에서 중복·누락이 생기기 쉬움<br />
+<b>🛠</b> <b>PASSTIME</b> 납부·환불·행사 알림 · 사용자별 발송 기록으로 중복 발송 해결
 
-<details>
-<summary><b>MQTT</b> · IoT 메시징</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/MQTT-111827?style=for-the-badge&logo=mqtt&logoColor=660066" alt="MQTT" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 브로커를 사이에 두고 토픽으로 발행(publish)·구독(subscribe)하는 경량 메시징 프로토콜 |
-| **주요 기능** | 토픽 기반 pub/sub · QoS 0~2 · Keep-alive · TLS |
-| **장점** | 헤더가 작아 저사양 기기·불안정한 네트워크에 적합하고, 장치끼리 서로 몰라도 연결됨 |
-| **단점** | 브로커가 단일 장애 지점이 되고, 메시지 스키마·순서 보장은 직접 설계해야 함 |
-| **구현 경험** | **XROSS** ESP32 무게 센서 → HiveMQ Cloud(TLS) → 서버, 서버 → 경고음 장치 · 페이로드를 방향값에서 절대 무게(JSON)로 정규화 |
+<sub>브로커를 사이에 두고 토픽으로 발행·구독하는 경량 메시징 프로토콜</sub>
 
-</details>
+<b>👍</b> 저사양 기기·불안정한 네트워크에 적합<br />
+<b>👎</b> 브로커가 단일 장애 지점, 메시지 스키마는 직접 설계<br />
+<b>🛠</b> <b>XROSS</b> ESP32 → HiveMQ Cloud(TLS) → 서버 → 경고음 장치
 
+</td>
+</tr>
+</table>
 
 ### 🗄️ Database
 
-<details>
-<summary><b>MongoDB</b> · 문서형 NoSQL</summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | JSON과 비슷한 문서(BSON)를 스키마 없이 저장하는 문서형 데이터베이스 |
-| **주요 기능** | 유연한 스키마 · 배열 필드 · `$addToSet`·`$nin` 같은 원자적 갱신 · 집계 파이프라인 |
-| **장점** | 행사·상품마다 필드가 달라도 그대로 저장하고, 배열 갱신을 원자적으로 처리 가능 |
-| **단점** | 조인이 약하고, 스키마가 느슨해 데이터 정합성을 코드에서 지켜야 함 |
-| **구현 경험** | **PASSTIME** 사용자·티켓·납부·환불·소속 7개 모델 · 알림 발송 기록을 배열 + 조건부 갱신으로 한 번만 처리 · **FinCue** 공시 상품·카드·소비 등 14개 컬렉션 |
+<sub>JSON 형태 문서를 스키마 없이 저장하는 문서형 DB</sub>
 
-</details>
+<b>👍</b> 필드가 제각각인 데이터를 그대로 담고 배열을 원자적으로 갱신<br />
+<b>👎</b> 조인이 약하고 정합성을 코드에서 지켜야 함<br />
+<b>🛠</b> <b>PASSTIME</b> 7개 모델 · <code>$addToSet</code> 조건부 갱신으로 알림 한 번만 · <b>FinCue</b> 14개 컬렉션
 
-<details>
-<summary><b>PostgreSQL · pgvector</b> · 관계형 DB · 벡터 검색</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/PostgreSQL_%C2%B7_pgvector-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL · pgvector" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 트랜잭션과 확장 기능이 강한 오픈소스 관계형 DB, pgvector는 임베딩 벡터 유사도 검색을 더하는 확장 |
-| **주요 기능** | ACID 트랜잭션 · 인덱스 · JSONB · 벡터 근접 검색 |
-| **장점** | 업무 데이터와 벡터 검색을 DB 하나로 처리해 운영 대상이 줄어듦 |
-| **단점** | 대규모 벡터 검색은 전용 벡터 DB보다 튜닝이 필요 |
-| **구현 경험** | **CareerPilot** 경험 검색을 pgvector + BM25 혼합으로, 임베딩 파인튜닝까지 더해 Recall@5 0.478 → **0.708** · **XROSS** 이벤트를 원시 → 의미 → 알림 3단계로 저장 |
+<sub>트랜잭션이 강한 관계형 DB + 임베딩 유사도 검색 확장</sub>
 
-</details>
+<b>👍</b> 업무 데이터와 벡터 검색을 DB 하나로 처리<br />
+<b>👎</b> 대규모 벡터 검색은 별도 튜닝 필요<br />
+<b>🛠</b> <b>CareerPilot</b> pgvector + BM25 혼합 검색, Recall@5 0.478 → <b>0.708</b>
 
-<details>
-<summary><b>MySQL · H2</b> · 관계형 DB</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/MySQL_%C2%B7_H2-111827?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL · H2" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 가장 널리 쓰이는 오픈소스 관계형 DB(MySQL)와 테스트·개발용 인메모리 DB(H2) |
-| **주요 기능** | JPA 엔티티 매핑 · 유니크 제약 · 트랜잭션 |
-| **장점** | JPA와 함께 쓰기 쉽고, H2로 테스트를 빠르게 돌릴 수 있음 |
-| **단점** | 운영 DB와 H2의 SQL 방언 차이로 테스트에서 못 잡는 문제가 생길 수 있음 |
-| **구현 경험** | **나만의 냉장고** 레시피·재료·사용자 냉장고 저장 · **Congraduation** 유니크 제약 때문에 성적표 재업로드가 500으로 실패하던 문제 해결 |
+<sub>널리 쓰는 관계형 DB + 테스트용 인메모리 DB</sub>
 
-</details>
+<b>👍</b> JPA와 쓰기 쉽고 H2로 테스트가 빠름<br />
+<b>👎</b> 운영 DB와 H2의 SQL 차이로 놓치는 문제가 생길 수 있음<br />
+<b>🛠</b> <b>나만의 냉장고</b> 레시피·냉장고 저장 · <b>Congraduation</b> 유니크 제약으로 인한 재업로드 500 해결
 
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### 🤖 AI · Data
 
-<details>
-<summary><b>LangGraph</b> · LLM 워크플로</summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangGraph" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | LLM 호출을 노드와 엣지로 이어 상태를 가진 그래프로 실행하는 프레임워크 |
-| **주요 기능** | 조건 분기 · 반복(수정 루프) · 단계별 상태 저장 |
-| **장점** | 프롬프트 하나로 다 시키는 것보다 단계별로 검사·재시도를 넣기 쉬움 |
-| **단점** | 단계가 늘수록 호출 수·지연·비용이 늘어남 |
-| **구현 경험** | **CareerPilot** 문항 분석 → 경험 검색 → 계획 → 작성 → 규칙 점검·수정 엔진 · 새 버전(v3)이 이전 버전에 1:1 승률 41%로 지자 평가 게이트가 병합을 막음 |
+<sub>LLM 호출을 노드·엣지로 이어 상태 있는 그래프로 실행하는 프레임워크</sub>
 
-</details>
+<b>👍</b> 단계마다 검사·재시도를 넣기 쉬움<br />
+<b>👎</b> 단계가 늘수록 호출 수·지연·비용 증가<br />
+<b>🛠</b> <b>CareerPilot</b> 문항 분석 → 경험 검색 → 계획 → 작성 → 점검 엔진
 
-<details>
-<summary><b>LiteLLM (AI Gateway)</b> · LLM 게이트웨이</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/LiteLLM-111827?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="LiteLLM" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 여러 LLM 제공자를 하나의 OpenAI 호환 API로 묶는 프록시 |
-| **주요 기능** | 모델 별칭 · 자동 대체(fallback) · 예산 상한 · semantic cache · 단가 조회 |
-| **장점** | 코드에서 모델을 바꾸지 않고 게이트웨이 설정만으로 전환·비용 관리 |
-| **단점** | 게이트웨이가 모든 호출의 경로라 장애 지점이 하나 늘어남 |
-| **구현 경험** | **CareerPilot** 모든 LLM 호출을 한 곳으로 모아 이달 LLM 비용 정가 $27.59 → 청구 추정 **$1.38** · Envoy AI Gateway와 나란히 비교한 뒤 기본값은 LiteLLM 유지 |
+<sub>여러 LLM을 OpenAI 호환 API 하나로 묶는 AI 게이트웨이</sub>
 
-</details>
+<b>👍</b> 코드 수정 없이 모델 전환·예산·캐시 관리<br />
+<b>👎</b> 모든 호출의 경로라 장애 지점이 하나 늘어남<br />
+<b>🛠</b> <b>CareerPilot</b> LLM 비용 정가 $27.59 → 청구 추정 <b>$1.38</b>
 
-<details>
-<summary><b>vLLM · QLoRA</b> · 모델 서빙 · 경량 파인튜닝</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/vLLM_%C2%B7_QLoRA-111827?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="vLLM · QLoRA" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | vLLM은 PagedAttention으로 처리량을 높인 LLM 추론 서버, QLoRA는 4bit 양자화 모델에 작은 어댑터만 학습하는 파인튜닝 기법 |
-| **주요 기능** | 연속 배칭 · 구조화 출력(JSON) 강제 · 저비용 GPU 학습 |
-| **장점** | 큰 모델을 단일 GPU에서 학습·서비스할 수 있음 |
-| **단점** | GPU는 놀아도 비용이 들고, 작은 모델은 품질·지연 손해가 생김 |
-| **구현 경험** | **CareerPilot** Qwen2.5-7B를 QLoRA로 증류(g5 스팟 18.1시간, 약 $12.5) → 품질 유지율 0.88~0.92 · 스팟 회수 시 **8초** 만에 외부 모델로 전환(176건 실패 0) · 지연은 10배 느려진 결과도 그대로 기록 |
+<sub>고처리량 LLM 추론 서버 + 4bit 모델에 어댑터만 학습하는 파인튜닝</sub>
 
-</details>
+<b>👍</b> 큰 모델을 단일 GPU에서 학습·서비스<br />
+<b>👎</b> GPU는 놀아도 비용, 작은 모델은 품질·지연 손해<br />
+<b>🛠</b> <b>CareerPilot</b> Qwen2.5-7B 증류(약 $12.5) · 스팟 회수 시 <b>8초</b> 전환, 176건 실패 0
 
-<details>
-<summary><b>Gemini · OpenAI API</b> · LLM API 연동</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Gemini_%C2%B7_OpenAI_API-111827?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini · OpenAI API" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 텍스트·이미지를 입력받아 생성·추출을 하는 상용 LLM API |
-| **주요 기능** | 멀티모달 입력 · JSON 형식 응답 · 시스템 프롬프트 |
-| **장점** | 직접 학습 없이 OCR·요약·대화 기능을 빠르게 붙일 수 있음 |
-| **단점** | 없는 값을 지어낼 수 있어(할루시네이션) 결과를 규칙으로 검증해야 함 |
-| **구현 경험** | **PASSTIME** Gemini로 송금 캡처에서 금액·받는 사람·날짜를 추출하고 규칙 점수와 합쳐 자동 승인 · **FinCue** OpenAI 챗봇에 질문 의도별 데이터만 넣고 "데이터에 있는 값만" 규칙 적용 |
+<sub>텍스트·이미지로 생성·추출을 하는 상용 LLM API</sub>
 
-</details>
+<b>👍</b> 직접 학습 없이 OCR·대화 기능을 빠르게 붙임<br />
+<b>👎</b> 없는 값을 지어낼 수 있어 규칙 검증 필요<br />
+<b>🛠</b> <b>PASSTIME</b> 송금 캡처 자동 검토 · <b>FinCue</b> 데이터 근거만 인용하는 금융 챗봇
 
-<details>
-<summary><b>scikit-learn · Flask</b> · ML · 추론 API</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/scikit--learn_%C2%B7_Flask-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn · Flask" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | scikit-learn은 전통 머신러닝 라이브러리, Flask는 가벼운 Python 웹 프레임워크 |
-| **주요 기능** | TF-IDF 벡터화 · KMeans 군집화 · REST 엔드포인트 |
-| **장점** | 정답 라벨 없이도 비슷한 데이터끼리 묶을 수 있고, 모델을 API로 바로 노출 |
-| **단점** | KMeans는 군집 수(k)를 직접 정해야 하고, 군집 안 순위는 따로 만들어야 함 |
-| **구현 경험** | **나만의 냉장고** 레시피 1,132개를 재료 구성으로 10개 군집화 · Spring Boot가 WebClient로 Flask `/recommend`를 호출 |
+<sub>전통 ML 라이브러리 + 가벼운 Python 웹 프레임워크</sub>
 
-</details>
+<b>👍</b> 라벨 없이 비슷한 데이터끼리 묶고 바로 API로 노출<br />
+<b>👎</b> KMeans는 k를 직접 정해야 하고 군집 안 순위는 따로 필요<br />
+<b>🛠</b> <b>나만의 냉장고</b> 레시피 1,132개를 10개 군집으로 · Spring이 WebClient로 호출
 
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### 📱 Client · IoT
 
-<details>
-<summary><b>ESP32 · HX711</b> · 임베디드 센서</summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/ESP32_%C2%B7_HX711-111827?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32 · HX711" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | Wi-Fi 내장 저가 마이크로컨트롤러(ESP32)와 로드셀 신호를 읽는 24bit ADC 모듈(HX711) |
-| **주요 기능** | Arduino 프레임워크 · Wi-Fi · TLS 클라이언트 · 시리얼 장치 제어(DFPlayer) |
-| **장점** | 저렴하고 Wi-Fi로 바로 클라우드 브로커에 연결 가능 |
-| **단점** | 센서 값이 흔들려 필터링이 필수, 메모리가 작아 TLS 인증서 검증·재연결을 신경 써야 함 |
-| **구현 경험** | **XROSS** 무게 센서: 이동 평균 + 20g 임계값 + 최대 0.7초 전송 규칙으로 흔들림과 지연을 함께 잡음 · 경고음 장치: MQTT로 받은 트랙 번호를 DFPlayer로 재생 |
+<sub>Wi-Fi 내장 마이크로컨트롤러 + 로드셀용 24bit ADC</sub>
 
-</details>
+<b>👍</b> 저렴하고 Wi-Fi로 클라우드 브로커에 바로 연결<br />
+<b>👎</b> 센서 값이 흔들려 필터링 필수, 메모리가 작음<br />
+<b>🛠</b> <b>XROSS</b> 이동 평균 + 20g 임계값 + 최대 0.7초 전송으로 흔들림과 지연을 함께 해결
 
-<details>
-<summary><b>Flutter</b> · 크로스플랫폼 앱</summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/Flutter-111827?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | Dart 코드 하나로 iOS·Android 앱을 만드는 Google UI 프레임워크 |
-| **주요 기능** | 위젯 기반 UI · 플랫폼 플러그인(NFC, FCM, AdMob, 인앱 결제) |
-| **장점** | 앱 두 개를 코드 하나로 유지보수 |
-| **단점** | 스토어 결제·광고처럼 플랫폼마다 정책이 다른 기능은 결국 각각 신경 써야 함 |
-| **구현 경험** | **PASSTIME** AdMob 배너 광고(로드 실패 시 영역 숨김) · `in_app_purchase`로 일시불 후원과 월간 구독, 결제 상태(대기·완료·복원·취소·오류)별 처리 |
+<sub>Dart 코드 하나로 iOS·Android 앱을 만드는 UI 프레임워크</sub>
 
-</details>
+<b>👍</b> 앱 두 개를 코드 하나로 유지보수<br />
+<b>👎</b> 스토어 결제·광고는 플랫폼별 정책을 따로 신경 써야 함<br />
+<b>🛠</b> <b>PASSTIME</b> AdMob 광고 · 인앱 결제(후원·월간 구독) 상태별 처리
 
-<details>
-<summary><b>React · TypeScript · Vite</b> · 웹 프론트엔드</summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+<img src="https://img.shields.io/badge/React_%C2%B7_TypeScript-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React · TypeScript" />
 
-| 구분 | 내용 |
-|:---:|:---|
-| **개념** | 컴포넌트 기반 UI 라이브러리(React)에 정적 타입(TypeScript)과 빠른 번들러(Vite)를 더한 조합 |
-| **주요 기능** | 컴포넌트 · 훅 · 라우팅 · 타입 검사 |
-| **장점** | API 응답 구조를 타입으로 고정해 화면과 서버가 어긋나는 실수를 줄임 |
-| **단점** | 상태 관리·라우팅 등 구조를 직접 골라야 함 |
-| **구현 경험** | **Congraduation** 프론트엔드 단독 개발(커밋 195개) · 영역별 이수 현황·부족 학점·이수체계도·졸업 시뮬레이션 대시보드 · **XROSS** POS 목업 웹 |
+<sub>컴포넌트 기반 UI + 정적 타입 (Vite 번들러)</sub>
 
-</details>
+<b>👍</b> API 응답 구조를 타입으로 고정해 화면·서버 불일치를 줄임<br />
+<b>👎</b> 상태 관리·라우팅 구조를 직접 골라야 함<br />
+<b>🛠</b> <b>Congraduation</b> 프론트엔드 단독 개발(커밋 195개) · <b>XROSS</b> POS 목업 웹
 
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 <br />
 
