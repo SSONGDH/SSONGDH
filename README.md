@@ -29,10 +29,10 @@
 
 <table>
   <tr>
-    <th align="left" width="42%">대회</th>
-    <th align="center" width="18%">결과</th>
-    <th align="left" width="28%">수여 기관</th>
-    <th align="center" width="12%">일자</th>
+    <th align="left" width="480">대회</th>
+    <th align="center" width="180">결과</th>
+    <th align="left" width="340">수여 기관</th>
+    <th align="center" width="160">일자</th>
   </tr>
   <tr>
     <td>[2026 제5회 세종 U&amp;I 페스티벌]<br />캡스톤디자인 경진대회</td>
@@ -88,16 +88,53 @@
 
 ## 🧭 Experience
 
-| 연도 | 활동 | 내용 |
-|:---:|:---|:---|
-| 2026 | SV Excellence in Technology<br />& Operations Program | San Jose State University<br />해외연수 **수료** |
-| 2026 | 세종대학교 컴퓨터공학과 조교 | 기초코딩 과목 조교<br />고급프로그래밍활용 과목 조교<br />**총괄조교** (1년) |
-| 2025 | 세종대학교 컴퓨터공학과 조교 | 기초코딩 과목 실습조교 (1년)<br />C++ 과목 조교 (6개월) |
-| 2025 | 세종대학교 컴퓨터공학과 학생회 | 사무차장 |
-| 2024 | 제주도 국토대장정 | **수료** |
-| 2024 | 세종대학교 컴퓨터공학과 학생회 | 사무부장 |
-| 2022 ~ 2023 | 정보보호병 | 군 복무 18개월 (2022.05 ~ 2023.11) |
-| 2021 | 세종대학교 컴퓨터공학과 학생회 | 민원부 수습 · 1학년 과대표 |
+<table>
+  <tr>
+    <th align="center" width="241">연도</th>
+    <th align="left" width="547">활동</th>
+    <th align="left" width="611">내용</th>
+  </tr>
+  <tr>
+    <td align="center">2026</td>
+    <td>SV Excellence in Technology<br />& Operations Program</td>
+    <td>San Jose State University<br />해외연수 <b>수료</b></td>
+  </tr>
+  <tr>
+    <td align="center">2026</td>
+    <td>세종대학교 컴퓨터공학과 조교</td>
+    <td>기초코딩 과목 조교<br />고급프로그래밍활용 과목 조교<br /><b>총괄조교</b> (1년)</td>
+  </tr>
+  <tr>
+    <td align="center">2025</td>
+    <td>세종대학교 컴퓨터공학과 조교</td>
+    <td>기초코딩 과목 실습조교 (1년)<br />C++ 과목 조교 (6개월)</td>
+  </tr>
+  <tr>
+    <td align="center">2025</td>
+    <td>세종대학교 컴퓨터공학과 학생회</td>
+    <td>사무차장</td>
+  </tr>
+  <tr>
+    <td align="center">2024</td>
+    <td>제주도 국토대장정</td>
+    <td><b>수료</b></td>
+  </tr>
+  <tr>
+    <td align="center">2024</td>
+    <td>세종대학교 컴퓨터공학과 학생회</td>
+    <td>사무부장</td>
+  </tr>
+  <tr>
+    <td align="center">2022 ~ 2023</td>
+    <td>정보보호병</td>
+    <td>군 복무 18개월 (2022.05 ~ 2023.11)</td>
+  </tr>
+  <tr>
+    <td align="center">2021</td>
+    <td>세종대학교 컴퓨터공학과 학생회</td>
+    <td>민원부 수습 · 1학년 과대표</td>
+  </tr>
+</table>
 
 <br />
 
@@ -105,10 +142,10 @@
 
 <table>
   <tr>
-    <th align="left" width="20%">Project</th>
-    <th align="left" width="30%">소개</th>
-    <th align="left" width="24%">내 역할</th>
-    <th align="left" width="26%">핵심 수치</th>
+    <th align="left" width="250">Project</th>
+    <th align="left" width="420">소개</th>
+    <th align="left" width="380">내 역할</th>
+    <th align="left" width="350">핵심 수치</th>
   </tr>
   <tr>
     <td><b>CareerPilot</b><br /><sub>개인 프로젝트</sub></td>
@@ -152,26 +189,67 @@
 
 ## 📜 Certifications
 
-| 자격증 | 취득 |
-|:---|:---:|
-| AWS Certified<br />Solutions Architect<br />– Associate (SAA) | 2026 |
-| SQLD | 2026 |
-| 정보처리기능사 | 2023 |
-| 네트워크관리사 2급 | 2021 |
-| 인명구조요원 | 2021 |
-| 한국사능력검정시험 | 2020 |
+<table>
+  <tr>
+    <th align="left" width="1222">자격증</th>
+    <th align="center" width="178">취득</th>
+  </tr>
+  <tr>
+    <td>AWS Certified Solutions Architect – Associate (SAA)</td>
+    <td align="center">2026</td>
+  </tr>
+  <tr>
+    <td>SQLD</td>
+    <td align="center">2026</td>
+  </tr>
+  <tr>
+    <td>정보처리기능사</td>
+    <td align="center">2023</td>
+  </tr>
+  <tr>
+    <td>네트워크관리사 2급</td>
+    <td align="center">2021</td>
+  </tr>
+  <tr>
+    <td>인명구조요원</td>
+    <td align="center">2021</td>
+  </tr>
+  <tr>
+    <td>한국사능력검정시험</td>
+    <td align="center">2020</td>
+  </tr>
+</table>
 
 <br />
 
 ## 🛠 Tech Stack
 
-| 분야 | 기술 |
-|:---:|:---|
-| **Infra / DevOps** | ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED) ![PM2](https://img.shields.io/badge/PM2-111827?style=flat-square&logo=pm2&logoColor=2B037A) ![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=FFFFFF) ![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=FFCA28) ![MQTT](https://img.shields.io/badge/MQTT-111827?style=flat-square&logo=mqtt&logoColor=660066) ![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=FFFFFF) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=FFFFFF) ![NestJS](https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs&logoColor=E0234E) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F) ![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=FFFFFF) ![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6) ![JWT](https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF) |
-| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1) ![Prisma](https://img.shields.io/badge/Prisma-111827?style=flat-square&logo=prisma&logoColor=FFFFFF) |
-| **AI / Data** | ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB) ![Flask](https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=FFFFFF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-111827?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![OpenAI](https://img.shields.io/badge/OpenAI_API-111827?style=flat-square&logo=openai&logoColor=FFFFFF) ![Gemini](https://img.shields.io/badge/Gemini_API-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2) |
-| **Client / IoT** | ![Flutter](https://img.shields.io/badge/Flutter-111827?style=flat-square&logo=flutter&logoColor=02569B) ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB) ![ESP32](https://img.shields.io/badge/ESP32-111827?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-111827?style=flat-square&logo=arduino&logoColor=00878F) |
+<table>
+  <tr>
+    <th align="center" width="202">분야</th>
+    <th align="left" width="1198">기술</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Infra / DevOps</b></td>
+    <td><img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" /> <img src="https://img.shields.io/badge/PM2-111827?style=flat-square&logo=pm2&logoColor=2B037A" alt="PM2" /> <img src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" /> <img src="https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" /> <img src="https://img.shields.io/badge/MQTT-111827?style=flat-square&logo=mqtt&logoColor=660066" alt="MQTT" /> <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" /> <img src="https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" /> <img src="https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java" /> <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Database</b></td>
+    <td><img src="https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" /> <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-111827?style=flat-square&logo=prisma&logoColor=FFFFFF" alt="Prisma" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI / Data</b></td>
+    <td><img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask" /> <img src="https://img.shields.io/badge/scikit--learn-111827?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" /> <img src="https://img.shields.io/badge/OpenAI_API-111827?style=flat-square&logo=openai&logoColor=FFFFFF" alt="OpenAI" /> <img src="https://img.shields.io/badge/Gemini_API-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Client / IoT</b></td>
+    <td><img src="https://img.shields.io/badge/Flutter-111827?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" /> <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/ESP32-111827?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32" /> <img src="https://img.shields.io/badge/Arduino-111827?style=flat-square&logo=arduino&logoColor=00878F" alt="Arduino" /></td>
+  </tr>
+</table>
 
 <br />
 
@@ -188,11 +266,24 @@
 
 2026년 하반기 실제 지원에 매일 쓰면서 만든 개인 프로젝트입니다. 인프라와 AI 양쪽을 기준선과 비교한 수치로 기록했고, 결과가 나빴던 실험도 그대로 남겼습니다.
 
-| 항목 | 내용 |
-|:---|:---|
-| 구분 | 개인 프로젝트 · 2026 하반기<br />16주 계획 완료 후 개선 중 |
-| 역할 | 기획 · 백엔드 · AI · 인프라 전부 (1인) |
-| 규모 | 설계 결정(ADR) 14개 · 병합 PR 60개 이상 |
+<table>
+  <tr>
+    <th align="left" width="211">항목</th>
+    <th align="left" width="1189">내용</th>
+  </tr>
+  <tr>
+    <td>구분</td>
+    <td>개인 프로젝트 · 2026 하반기<br />16주 계획 완료 후 개선 중</td>
+  </tr>
+  <tr>
+    <td>역할</td>
+    <td>기획 · 백엔드 · AI · 인프라 전부 (1인)</td>
+  </tr>
+  <tr>
+    <td>규모</td>
+    <td>설계 결정(ADR) 14개 · 병합 PR 60개 이상</td>
+  </tr>
+</table>
 
 ```mermaid
 flowchart LR
@@ -225,40 +316,123 @@ flowchart LR
 
 <br />
 
-| 지표 | 처음 | 지금 |
-|:---|:---:|:---:|
-| 평가 종합 점수 (고정 50문항) | 77.5 ± 1.6 | **80.4 ± 1.4** |
-| 경험 검색 Recall@5 / MRR | 0.478 / 0.481 | **0.708 / 0.789** |
-| 사실성 검증기 정확도 | 87.1% | **92.4%** |
-| 공고 선별 정밀도 | 61.0% | **91.3~92.8%** |
-| 배포 | 손으로 4.5~5.6분 | **푸시만, 41초** |
-| 부하 (백엔드 1개) | - | **583 req/s, p95 24ms** |
-| 단순 프롬프트 대비 1:1 승률 | 34% | **51%** (이긴다고 말하지 않음) |
+<table>
+  <tr>
+    <th align="left" width="546">지표</th>
+    <th align="center" width="341">처음</th>
+    <th align="center" width="512">지금</th>
+  </tr>
+  <tr>
+    <td>평가 종합 점수 (고정 50문항)</td>
+    <td align="center">77.5 ± 1.6</td>
+    <td align="center"><b>80.4 ± 1.4</b></td>
+  </tr>
+  <tr>
+    <td>경험 검색 Recall@5 / MRR</td>
+    <td align="center">0.478 / 0.481</td>
+    <td align="center"><b>0.708 / 0.789</b></td>
+  </tr>
+  <tr>
+    <td>사실성 검증기 정확도</td>
+    <td align="center">87.1%</td>
+    <td align="center"><b>92.4%</b></td>
+  </tr>
+  <tr>
+    <td>공고 선별 정밀도</td>
+    <td align="center">61.0%</td>
+    <td align="center"><b>91.3~92.8%</b></td>
+  </tr>
+  <tr>
+    <td>배포</td>
+    <td align="center">손으로 4.5~5.6분</td>
+    <td align="center"><b>푸시만, 41초</b></td>
+  </tr>
+  <tr>
+    <td>부하 (백엔드 1개)</td>
+    <td align="center">-</td>
+    <td align="center"><b>583 req/s, p95 24ms</b></td>
+  </tr>
+  <tr>
+    <td>단순 프롬프트 대비 1:1 승률</td>
+    <td align="center">34%</td>
+    <td align="center"><b>51%</b> (이긴다고 말하지 않음)</td>
+  </tr>
+</table>
 
-| 영역 | 기술 |
-|:---|:---|
-| 배포·운영 | Kubernetes (kind · k3s · EKS 검증)<br />Helm · Argo CD · KEDA |
-| 메시·관측 | Istio ambient · Envoy Gateway<br />Prometheus · Grafana · Loki · Chaos Mesh |
-| 클라우드 | AWS · Terraform · GitHub OIDC<br />Secrets Manager + IRSA · ECR · S3 · SQS |
-| AI 플랫폼 | LiteLLM AI Gateway<br />MCP 서버 · MLflow · Langfuse |
-| 생성·학습 | LangGraph · pgvector · BM25<br />임베딩 파인튜닝 · QLoRA · TEI · vLLM |
-| 앱 | Spring Boot · Flyway · Python · FastAPI<br />Redis Streams · PostgreSQL · React |
+<table>
+  <tr>
+    <th align="left" width="321">영역</th>
+    <th align="left" width="1079">기술</th>
+  </tr>
+  <tr>
+    <td>배포·운영</td>
+    <td>Kubernetes (kind · k3s · EKS 검증)<br />Helm · Argo CD · KEDA</td>
+  </tr>
+  <tr>
+    <td>메시·관측</td>
+    <td>Istio ambient · Envoy Gateway<br />Prometheus · Grafana · Loki · Chaos Mesh</td>
+  </tr>
+  <tr>
+    <td>클라우드</td>
+    <td>AWS · Terraform · GitHub OIDC<br />Secrets Manager + IRSA · ECR · S3 · SQS</td>
+  </tr>
+  <tr>
+    <td>AI 플랫폼</td>
+    <td>LiteLLM AI Gateway<br />MCP 서버 · MLflow · Langfuse</td>
+  </tr>
+  <tr>
+    <td>생성·학습</td>
+    <td>LangGraph · pgvector · BM25<br />임베딩 파인튜닝 · QLoRA · TEI · vLLM</td>
+  </tr>
+  <tr>
+    <td>앱</td>
+    <td>Spring Boot · Flyway · Python · FastAPI<br />Redis Streams · PostgreSQL · React</td>
+  </tr>
+</table>
 
 </details>
 
 
 **🤔 왜 이 기술을 썼나**
 
-| 기술 | 선택 이유 |
-|:---|:---|
-| Spring Boot +<br />Python 분리 | API·트랜잭션은 Spring,<br />LLM·ML 생태계는 Python이 강해서 나눴고,<br />둘은 Redis Streams 큐로만 연결 |
-| kind →<br />EC2 스팟 k3s →<br />EKS 검증 | 개인 PC 메모리 10GB 안에서<br />매일 쓰는 서비스를 돌려야 했음.<br />운영은 하루 약 1,500원인 스팟 k3s,<br />EKS는 컨트롤 플레인 비용 때문에 검증할 때만 |
-| Argo CD +<br />별도 GitOps 저장소 | 손 배포 4.5~5.6분을 없애고,<br />배포 기록을 커밋으로 남기며,<br />롤백은 `git revert` 한 번으로 |
-| Istio ambient | 남은 메모리 1.9GB로는 sidecar<br />40개(2~4GB)를 감당할 수 없어서 |
-| KEDA + Redis Streams | 큐가 비어도 워커 6개가 늘 떠 있었음.<br />작업이 있을 때만 켜지게 |
-| Terraform (NAT 없음) | AWS 환경을 필요할 때만 띄웠다 내리기 위해.<br />NAT 게이트웨이(월 약 $32) 대신 S3 엔드포인트 |
-| LiteLLM AI Gateway | 모델 별칭·자동 대체·예산·캐시를<br />코드 밖 한 곳에서 관리 |
-| Prometheus<br />Loki(Alloy) | 실패해도 기록이 남지 않던<br />작업을 알림으로 잡기 위해.<br />Promtail은 지원 종료라 Alloy 채택 |
+<table>
+  <tr>
+    <th align="left" width="600">기술</th>
+    <th align="left" width="800">선택 이유</th>
+  </tr>
+  <tr>
+    <td>Spring Boot + Python 분리</td>
+    <td>API·트랜잭션은 Spring,<br />LLM·ML 생태계는 Python이 강해서 나눴고,<br />둘은 Redis Streams 큐로만 연결</td>
+  </tr>
+  <tr>
+    <td>kind → EC2 스팟 k3s → EKS 검증</td>
+    <td>개인 PC 메모리 10GB 안에서<br />매일 쓰는 서비스를 돌려야 했음.<br />운영은 하루 약 1,500원인 스팟 k3s,<br />EKS는 컨트롤 플레인 비용 때문에 검증할 때만</td>
+  </tr>
+  <tr>
+    <td>Argo CD + 별도 GitOps 저장소</td>
+    <td>손 배포 4.5~5.6분을 없애고,<br />배포 기록을 커밋으로 남기며,<br />롤백은 <code>git revert</code> 한 번으로</td>
+  </tr>
+  <tr>
+    <td>Istio ambient</td>
+    <td>남은 메모리 1.9GB로는 sidecar<br />40개(2~4GB)를 감당할 수 없어서</td>
+  </tr>
+  <tr>
+    <td>KEDA + Redis Streams</td>
+    <td>큐가 비어도 워커 6개가 늘 떠 있었음.<br />작업이 있을 때만 켜지게</td>
+  </tr>
+  <tr>
+    <td>Terraform (NAT 없음)</td>
+    <td>AWS 환경을 필요할 때만 띄웠다 내리기 위해.<br />NAT 게이트웨이(월 약 $32) 대신 S3 엔드포인트</td>
+  </tr>
+  <tr>
+    <td>LiteLLM AI Gateway</td>
+    <td>모델 별칭·자동 대체·예산·캐시를<br />코드 밖 한 곳에서 관리</td>
+  </tr>
+  <tr>
+    <td>Prometheus · Loki(Alloy)</td>
+    <td>실패해도 기록이 남지 않던<br />작업을 알림으로 잡기 위해.<br />Promtail은 지원 종료라 Alloy 채택</td>
+  </tr>
+</table>
 
 **🔧 트러블슈팅**
 
@@ -349,12 +523,28 @@ flowchart LR
 
 엣지 Vision AI, IoT 무게 센서, POS 결제 데이터를 교차검증해 무인매장에서 **누가 · 무엇을 · 몇 개 · 결제했는가**를 실시간으로 판별합니다.
 
-| 항목 | 내용 |
-|:---|:---|
-| 과목 · 기간 | 2026-1 세종대학교 캡스톤디자인<br />2026.03.03 ~ 2026.06.19 (16주) |
-| 팀 | X-IV (4명) · 협력기업 씨에스리 |
-| 내 역할 | **팀장** · POS 연동 · 무게 센서·경고음 IoT<br />결제 비교 로직 · 학습 데이터 수집·라벨링 |
-| 수상 | 대상 4회: 창의설계경진대회<br />WITHUS SMART Tournament<br />In-Jeju Challenge(도지사상)<br />세종대학교 창업아이템 경진대회<br />AI·SW 인재 페스티벌 우수작품<br />경진대회 한국정보과학회장상<br />세종 U&amp;I 페스티벌 캡스톤디자인 경진대회 우수상 |
+<table>
+  <tr>
+    <th align="left" width="320">항목</th>
+    <th align="left" width="1080">내용</th>
+  </tr>
+  <tr>
+    <td>과목 · 기간</td>
+    <td>2026-1 세종대학교 캡스톤디자인<br />2026.03.03 ~ 2026.06.19 (16주)</td>
+  </tr>
+  <tr>
+    <td>팀</td>
+    <td>X-IV (4명) · 협력기업 씨에스리</td>
+  </tr>
+  <tr>
+    <td>내 역할</td>
+    <td><b>팀장</b> · POS 연동 · 무게 센서·경고음 IoT<br />결제 비교 로직 · 학습 데이터 수집·라벨링</td>
+  </tr>
+  <tr>
+    <td>수상</td>
+    <td>대상 4회: 창의설계경진대회<br />WITHUS SMART Tournament<br />In-Jeju Challenge(도지사상)<br />세종대학교 창업아이템 경진대회<br />AI·SW 인재 페스티벌 우수작품<br />경진대회 한국정보과학회장상<br />세종 U&amp;I 페스티벌 캡스톤디자인 경진대회 우수상</td>
+  </tr>
+</table>
 
 ```mermaid
 flowchart LR
@@ -383,11 +573,28 @@ flowchart LR
 
 **3단계 교차검증**
 
-| 단계 | 입력 | 역할 |
-|:---:|:---|:---|
-| 1 | Vision AI (천장·매대 카메라) | 고객 ID 추적, Pick / Put / Noise 행동 인식 |
-| 2 | IoT 무게 센서 (ESP32 + HX711) | 무게 증감 방향·변화량으로 실제 수량 검증 |
-| 3 | POS 결제 데이터 | 가상 장바구니와 결제 내역 비교 후 최종 판정 |
+<table>
+  <tr>
+    <th align="center" width="127">단계</th>
+    <th align="left" width="525">입력</th>
+    <th align="left" width="748">역할</th>
+  </tr>
+  <tr>
+    <td align="center">1</td>
+    <td>Vision AI (천장·매대 카메라)</td>
+    <td>고객 ID 추적, Pick / Put / Noise 행동 인식</td>
+  </tr>
+  <tr>
+    <td align="center">2</td>
+    <td>IoT 무게 센서 (ESP32 + HX711)</td>
+    <td>무게 증감 방향·변화량으로 실제 수량 검증</td>
+  </tr>
+  <tr>
+    <td align="center">3</td>
+    <td>POS 결제 데이터</td>
+    <td>가상 장바구니와 결제 내역 비교 후 최종 판정</td>
+  </tr>
+</table>
 
 AI는 감지와 후보 생성만 맡고, 최종 미결제 판정은 서버가 센서·결제 데이터를 종합해 결정하도록 책임을 분리했습니다.
 
@@ -395,13 +602,38 @@ AI는 감지와 후보 생성만 맡고, 최종 미결제 판정은 서버가 �
 
 **탐지 시나리오**
 
-| 시나리오 | 판정 이벤트 | 대응 |
-|:---|:---|:---|
-| 정상 구매 | `PAYMENT_MATCHED`<br />→ `EXIT_LINE_CROSSED` | 알림 없음 |
-| 결제 불일치 | `PAYMENT_MISMATCH` | 웹·모바일 알림 |
-| 미결제 퇴장 | `UNPAID_SUSPICIOUS` | CRITICAL 알림 + 매장 경고음 |
-| 장기 체류 | `LONG_STAY` | WARNING 알림 |
-| 쓰러짐 | `FALL_DETECTED` | CRITICAL 알림 + 경고음 |
+<table>
+  <tr>
+    <th align="left" width="300">시나리오</th>
+    <th align="left" width="480">판정 이벤트</th>
+    <th align="left" width="620">대응</th>
+  </tr>
+  <tr>
+    <td>정상 구매</td>
+    <td><code>PAYMENT_MATCHED</code><br />→ <code>EXIT_LINE_CROSSED</code></td>
+    <td>알림 없음</td>
+  </tr>
+  <tr>
+    <td>결제 불일치</td>
+    <td><code>PAYMENT_MISMATCH</code></td>
+    <td>웹·모바일 알림</td>
+  </tr>
+  <tr>
+    <td>미결제 퇴장</td>
+    <td><code>UNPAID_SUSPICIOUS</code></td>
+    <td>CRITICAL 알림 + 매장 경고음</td>
+  </tr>
+  <tr>
+    <td>장기 체류</td>
+    <td><code>LONG_STAY</code></td>
+    <td>WARNING 알림</td>
+  </tr>
+  <tr>
+    <td>쓰러짐</td>
+    <td><code>FALL_DETECTED</code></td>
+    <td>CRITICAL 알림 + 경고음</td>
+  </tr>
+</table>
 
 **내가 맡은 부분**
 
@@ -416,33 +648,96 @@ AI는 감지와 후보 생성만 맡고, 최종 미결제 판정은 서버가 �
 
 <br />
 
-| 지표 (시연 환경) | 목표 | 결과 |
-|:---|:---:|:---:|
-| Pick / Put / Noise 행동 인식 정확도 | 90% 이상 | **96.7%** (58/60) |
-| Macro F1 | 0.85 이상 | **0.90** |
-| 센서-비전 교차검증 통과율 | 90% 이상 | **95.0%** (57/60) |
-| E2E 지연 (센서 → 서버) | 3초 이내 | 평균 **2.6초** |
-| 요구사항 종합 이행률 | - | **97 / 100** |
+<table>
+  <tr>
+    <th align="left" width="791">지표 (시연 환경)</th>
+    <th align="center" width="264">목표</th>
+    <th align="center" width="345">결과</th>
+  </tr>
+  <tr>
+    <td>Pick / Put / Noise 행동 인식 정확도</td>
+    <td align="center">90% 이상</td>
+    <td align="center"><b>96.7%</b> (58/60)</td>
+  </tr>
+  <tr>
+    <td>Macro F1</td>
+    <td align="center">0.85 이상</td>
+    <td align="center"><b>0.90</b></td>
+  </tr>
+  <tr>
+    <td>센서-비전 교차검증 통과율</td>
+    <td align="center">90% 이상</td>
+    <td align="center"><b>95.0%</b> (57/60)</td>
+  </tr>
+  <tr>
+    <td>E2E 지연 (센서 → 서버)</td>
+    <td align="center">3초 이내</td>
+    <td align="center">평균 <b>2.6초</b></td>
+  </tr>
+  <tr>
+    <td>요구사항 종합 이행률</td>
+    <td align="center">-</td>
+    <td align="center"><b>97 / 100</b></td>
+  </tr>
+</table>
 
-| 계층 | 기술 |
-|:---|:---|
-| Edge AI | Jetson Orin Nano · YOLOv8 + ByteTrack<br />TSM / ResNet50 · TensorRT FP16 · OpenCV |
-| IoT | ESP32 · HX711 로드셀<br />DFPlayer Mini · MQTT (HiveMQ Cloud) |
-| Backend | NestJS 11 · TypeScript · Prisma<br />PostgreSQL · JWT / Passport<br />Swagger · SSE · FCM |
-| Frontend | React 19 · Vite · Tailwind CSS 4<br />TanStack Query · Zustand<br />Turborepo · React Native |
-| Streaming · POS | WebRTC 실시간 CCTV · React + Vite POS 목업 |
+<table>
+  <tr>
+    <th align="left" width="418">계층</th>
+    <th align="left" width="982">기술</th>
+  </tr>
+  <tr>
+    <td>Edge AI</td>
+    <td>Jetson Orin Nano · YOLOv8 + ByteTrack<br />TSM / ResNet50 · TensorRT FP16 · OpenCV</td>
+  </tr>
+  <tr>
+    <td>IoT</td>
+    <td>ESP32 · HX711 로드셀<br />DFPlayer Mini · MQTT (HiveMQ Cloud)</td>
+  </tr>
+  <tr>
+    <td>Backend</td>
+    <td>NestJS 11 · TypeScript · Prisma<br />PostgreSQL · JWT / Passport<br />Swagger · SSE · FCM</td>
+  </tr>
+  <tr>
+    <td>Frontend</td>
+    <td>React 19 · Vite · Tailwind CSS 4<br />TanStack Query · Zustand<br />Turborepo · React Native</td>
+  </tr>
+  <tr>
+    <td>Streaming · POS</td>
+    <td>WebRTC 실시간 CCTV · React + Vite POS 목업</td>
+  </tr>
+</table>
 
 </details>
 
 **🤔 왜 이 기술을 썼나**
 
-| 기술 | 선택 이유 |
-|:---|:---|
-| ESP32 + HX711 | Wi-Fi가 내장된 저가 보드라 매대마다 붙이기 쉽고,<br />HX711(24bit ADC)로 로드셀의 작은<br />무게 변화까지 읽을 수 있어서 |
-| MQTT<br />(HiveMQ Cloud, TLS) | 센서·경고음 장치·서버가 서로를<br />몰라도 토픽으로만 연결되고,<br />브로커를 직접 운영하지 않아도 돼서 |
-| DFPlayer Mini | 서버가 MQTT로 트랙 번호만 보내면<br />매장에서 바로 경고음을 낼 수 있어서 |
-| POS 목업 웹 | 실제 POS 연동 전에 결제 데이터가 서버<br />판정까지 흐르는지 먼저 검증하기 위해 |
-| 최종 판정은 서버에서 | AI는 감지와 후보만 맡고,<br />미결제 판정은 센서·결제<br />데이터를 함께 본 서버가 내려<br />AI 오탐이 그대로 알림이 되지 않게 |
+<table>
+  <tr>
+    <th align="left" width="490">기술</th>
+    <th align="left" width="910">선택 이유</th>
+  </tr>
+  <tr>
+    <td>ESP32 + HX711</td>
+    <td>Wi-Fi가 내장된 저가 보드라 매대마다 붙이기 쉽고,<br />HX711(24bit ADC)로 로드셀의 작은<br />무게 변화까지 읽을 수 있어서</td>
+  </tr>
+  <tr>
+    <td>MQTT (HiveMQ Cloud, TLS)</td>
+    <td>센서·경고음 장치·서버가 서로를<br />몰라도 토픽으로만 연결되고,<br />브로커를 직접 운영하지 않아도 돼서</td>
+  </tr>
+  <tr>
+    <td>DFPlayer Mini</td>
+    <td>서버가 MQTT로 트랙 번호만 보내면<br />매장에서 바로 경고음을 낼 수 있어서</td>
+  </tr>
+  <tr>
+    <td>POS 목업 웹</td>
+    <td>실제 POS 연동 전에 결제 데이터가 서버<br />판정까지 흐르는지 먼저 검증하기 위해</td>
+  </tr>
+  <tr>
+    <td>최종 판정은 서버에서</td>
+    <td>AI는 감지와 후보만 맡고,<br />미결제 판정은 센서·결제<br />데이터를 함께 본 서버가 내려<br />AI 오탐이 그대로 알림이 되지 않게</td>
+  </tr>
+</table>
 
 **🔧 트러블슈팅**
 
@@ -551,33 +846,90 @@ flowchart LR
 
 <br />
 
-| 지표 | 수치 |
-|:---|:---:|
-| 가입 사용자 | 108명 |
-| 행사 참가 이력 | 53건 |
-| 등록 단체 | 4곳 |
-| 단체 가입 요청 | 2건 |
+<table>
+  <tr>
+    <th align="left" width="933">지표</th>
+    <th align="center" width="467">수치</th>
+  </tr>
+  <tr>
+    <td>가입 사용자</td>
+    <td align="center">108명</td>
+  </tr>
+  <tr>
+    <td>행사 참가 이력</td>
+    <td align="center">53건</td>
+  </tr>
+  <tr>
+    <td>등록 단체</td>
+    <td align="center">4곳</td>
+  </tr>
+  <tr>
+    <td>단체 가입 요청</td>
+    <td align="center">2건</td>
+  </tr>
+</table>
 
-| 구분 | 기술 |
-|:---|:---|
-| Backend | Node.js · Express · MongoDB / Mongoose<br />JWT · Multer · node-cron<br />Firebase Admin · Gemini API |
-| Infra | Docker · PM2 · GitHub Webhook |
-| App | Flutter (iOS / Android) · NFC · FCM |
-| Monetization | Google AdMob<br />In-App Purchase<br />월간 정기 구독 |
+<table>
+  <tr>
+    <th align="left" width="373">구분</th>
+    <th align="left" width="1027">기술</th>
+  </tr>
+  <tr>
+    <td>Backend</td>
+    <td>Node.js · Express · MongoDB / Mongoose<br />JWT · Multer · node-cron<br />Firebase Admin · Gemini API</td>
+  </tr>
+  <tr>
+    <td>Infra</td>
+    <td>Docker · PM2 · GitHub Webhook</td>
+  </tr>
+  <tr>
+    <td>App</td>
+    <td>Flutter (iOS / Android) · NFC · FCM</td>
+  </tr>
+  <tr>
+    <td>Monetization</td>
+    <td>Google AdMob<br />In-App Purchase<br />월간 정기 구독</td>
+  </tr>
+</table>
 
 </details>
 
 **🤔 왜 이 기술을 썼나**
 
-| 기술 | 선택 이유 |
-|:---|:---|
-| Node.js + Express | 혼자 앱 백엔드를 빠르게 만들고 자주 바꿔야 했고,<br />앱과 주고받는 데이터가 전부 JSON이라서 |
-| MongoDB | 행사마다 필드가 다른 티켓·납부<br />데이터를 그대로 담고,<br />알림 발송 기록 같은 배열을<br />원자적으로 갱신할 수 있어서 |
-| 세종대 SSO → 자체 JWT | 학생 인증은 학교 계정으로 하되,<br />요청마다 학교 포털에 의존하지 않기 위해 |
-| Firebase Cloud<br />Messaging | iOS·Android 푸시를 API 하나로 보내기 위해 |
-| Gemini (멀티모달) | 납부 증빙 캡처는 은행·앱마다 화면이 달라,<br />이미지에서 금액·받는 사람·날짜를<br />읽는 데 OCR 규칙보다 유연해서 |
-| node-cron | 1분 단위 행사 알림과 만료 데이터<br />정리를 별도 서버 없이 돌리기 위해 |
-| Docker + PM2 + Webhook | 서버 한 대 규모에서 쿠버네티스 없이<br />무중단 재시작과 자동 배포를 하기 위해 |
+<table>
+  <tr>
+    <th align="left" width="490">기술</th>
+    <th align="left" width="910">선택 이유</th>
+  </tr>
+  <tr>
+    <td>Node.js + Express</td>
+    <td>혼자 앱 백엔드를 빠르게 만들고 자주 바꿔야 했고,<br />앱과 주고받는 데이터가 전부 JSON이라서</td>
+  </tr>
+  <tr>
+    <td>MongoDB</td>
+    <td>행사마다 필드가 다른 티켓·납부<br />데이터를 그대로 담고,<br />알림 발송 기록 같은 배열을<br />원자적으로 갱신할 수 있어서</td>
+  </tr>
+  <tr>
+    <td>세종대 SSO → 자체 JWT</td>
+    <td>학생 인증은 학교 계정으로 하되,<br />요청마다 학교 포털에 의존하지 않기 위해</td>
+  </tr>
+  <tr>
+    <td>Firebase Cloud Messaging</td>
+    <td>iOS·Android 푸시를 API 하나로 보내기 위해</td>
+  </tr>
+  <tr>
+    <td>Gemini (멀티모달)</td>
+    <td>납부 증빙 캡처는 은행·앱마다 화면이 달라,<br />이미지에서 금액·받는 사람·날짜를<br />읽는 데 OCR 규칙보다 유연해서</td>
+  </tr>
+  <tr>
+    <td>node-cron</td>
+    <td>1분 단위 행사 알림과 만료 데이터<br />정리를 별도 서버 없이 돌리기 위해</td>
+  </tr>
+  <tr>
+    <td>Docker + PM2 + Webhook</td>
+    <td>서버 한 대 규모에서 쿠버네티스 없이<br />무중단 재시작과 자동 배포를 하기 위해</td>
+  </tr>
+</table>
 
 **🔧 트러블슈팅**
 
@@ -667,24 +1019,59 @@ flowchart LR
 
 <br />
 
-| 구분 | 기술 |
-|:---|:---|
-| Backend | Java 17 · Spring Boot 3.5<br />Spring Data JPA · H2 · Validation<br />springdoc(Swagger) · JWT |
-| Frontend | React 19 · TypeScript · Vite<br />React Router 7 · Tailwind CSS 4 |
-| Infra | Vercel |
+<table>
+  <tr>
+    <th align="left" width="329">구분</th>
+    <th align="left" width="1071">기술</th>
+  </tr>
+  <tr>
+    <td>Backend</td>
+    <td>Java 17 · Spring Boot 3.5<br />Spring Data JPA · H2 · Validation<br />springdoc(Swagger) · JWT</td>
+  </tr>
+  <tr>
+    <td>Frontend</td>
+    <td>React 19 · TypeScript · Vite<br />React Router 7 · Tailwind CSS 4</td>
+  </tr>
+  <tr>
+    <td>Infra</td>
+    <td>Vercel</td>
+  </tr>
+</table>
 
 </details>
 
 **🤔 왜 이 기술을 썼나**
 
-| 기술 | 선택 이유 |
-|:---|:---|
-| Spring Boot + JPA | 졸업요건·공학인증 규칙이 학과·입학연도마다 달라,<br />타입과 단위 테스트로 규칙을 지키기 위해 |
-| 엑셀(xlsx) 업로드 | 학생이 학교 포털에서 받는 기이수성적<br />파일을 그대로 올리면 되도록.<br />별도 입력 없이 |
-| React +<br />TypeScript + Vite | 판정 결과 구조가 복잡해 API<br />응답을 타입으로 고정하기 위해 |
-| JWT + 폐기 목록 | 무상태 인증을 유지하면서<br />로그아웃은 즉시 반영하기 위해 |
-| 시간표 업로드 →<br />GitHub 자동 커밋 | 학기마다 바뀌는 강의시간표 데이터의<br />변경 이력을 Git에 남기기 위해 |
-| Vercel | 프론트엔드를 서버 관리 없이 배포하기 위해 |
+<table>
+  <tr>
+    <th align="left" width="569">기술</th>
+    <th align="left" width="831">선택 이유</th>
+  </tr>
+  <tr>
+    <td>Spring Boot + JPA</td>
+    <td>졸업요건·공학인증 규칙이 학과·입학연도마다 달라,<br />타입과 단위 테스트로 규칙을 지키기 위해</td>
+  </tr>
+  <tr>
+    <td>엑셀(xlsx) 업로드</td>
+    <td>학생이 학교 포털에서 받는 기이수성적<br />파일을 그대로 올리면 되도록.<br />별도 입력 없이</td>
+  </tr>
+  <tr>
+    <td>React + TypeScript + Vite</td>
+    <td>판정 결과 구조가 복잡해 API<br />응답을 타입으로 고정하기 위해</td>
+  </tr>
+  <tr>
+    <td>JWT + 폐기 목록</td>
+    <td>무상태 인증을 유지하면서<br />로그아웃은 즉시 반영하기 위해</td>
+  </tr>
+  <tr>
+    <td>시간표 업로드 → GitHub 자동 커밋</td>
+    <td>학기마다 바뀌는 강의시간표 데이터의<br />변경 이력을 Git에 남기기 위해</td>
+  </tr>
+  <tr>
+    <td>Vercel</td>
+    <td>프론트엔드를 서버 관리 없이 배포하기 위해</td>
+  </tr>
+</table>
 
 **🔧 트러블슈팅**
 
@@ -764,12 +1151,28 @@ flowchart LR
 
 **사용한 API**
 
-| API | 용도 |
-|:---|:---|
-| 금융감독원<br />금융상품통합비교공시<br />API | 정기예금 · 적금<br />연금저축 금리·기간·한도 수집 (종류별 최대 300건) |
-| 카드고릴라 카드 데이터 | 카드명·연회비·전월실적·혜택<br />분야 수집 (최대 1,000건) |
-| OpenAI Chat<br />Completions API | 소비·수입 요약을 프롬프트에 주입한 맞춤 금융 챗봇 |
-| Kakao OAuth2 로그인 | 카카오 토큰으로 사용자 조회 후 JWT 발급 |
+<table>
+  <tr>
+    <th align="left" width="587">API</th>
+    <th align="left" width="813">용도</th>
+  </tr>
+  <tr>
+    <td>금융감독원 금융상품통합비교공시 API</td>
+    <td>정기예금 · 적금<br />연금저축 금리·기간·한도 수집 (종류별 최대 300건)</td>
+  </tr>
+  <tr>
+    <td>카드고릴라 카드 데이터</td>
+    <td>카드명·연회비·전월실적·혜택<br />분야 수집 (최대 1,000건)</td>
+  </tr>
+  <tr>
+    <td>OpenAI Chat Completions API</td>
+    <td>소비·수입 요약을 프롬프트에 주입한 맞춤 금융 챗봇</td>
+  </tr>
+  <tr>
+    <td>Kakao OAuth2 로그인</td>
+    <td>카카오 토큰으로 사용자 조회 후 JWT 발급</td>
+  </tr>
+</table>
 
 **주요 기능**
 
@@ -783,22 +1186,51 @@ flowchart LR
 
 <br />
 
-| 구분 | 기술 |
-|:---|:---|
-| Backend | Java 17 · Spring Boot 3.5.7<br />Spring Security · OAuth2 Client · JWT<br />RestTemplate · springdoc(Swagger) |
-| Database | MongoDB (Spring Data MongoDB) · H2 |
-| External API | 금융감독원 finlife API · 카드 데이터 API<br />OpenAI API · Kakao API |
+<table>
+  <tr>
+    <th align="left" width="367">구분</th>
+    <th align="left" width="1033">기술</th>
+  </tr>
+  <tr>
+    <td>Backend</td>
+    <td>Java 17 · Spring Boot 3.5.7<br />Spring Security · OAuth2 Client · JWT<br />RestTemplate · springdoc(Swagger)</td>
+  </tr>
+  <tr>
+    <td>Database</td>
+    <td>MongoDB (Spring Data MongoDB) · H2</td>
+  </tr>
+  <tr>
+    <td>External API</td>
+    <td>금융감독원 finlife API · 카드 데이터 API<br />OpenAI API · Kakao API</td>
+  </tr>
+</table>
 
 </details>
 
 **🤔 왜 이 기술을 썼나**
 
-| 기술 | 선택 이유 |
-|:---|:---|
-| Spring Boot +<br />Security OAuth2 | 카카오 로그인 →<br />JWT 발급까지 표준 흐름으로 구현하기 위해 |
-| MongoDB | 예금·적금·연금저축·카드마다<br />필드가 달라 한 스키마로 묶기 어려워서 |
-| 금융감독원 공시 API | 금리·기간·한도를 공식 공시 데이터로 받기 위해 |
-| OpenAI API | 사용자의 실제 소비 데이터를<br />근거로 대화형 답변을 주기 위해 |
+<table>
+  <tr>
+    <th align="left" width="550">기술</th>
+    <th align="left" width="850">선택 이유</th>
+  </tr>
+  <tr>
+    <td>Spring Boot + Security OAuth2</td>
+    <td>카카오 로그인 →<br />JWT 발급까지 표준 흐름으로 구현하기 위해</td>
+  </tr>
+  <tr>
+    <td>MongoDB</td>
+    <td>예금·적금·연금저축·카드마다<br />필드가 달라 한 스키마로 묶기 어려워서</td>
+  </tr>
+  <tr>
+    <td>금융감독원 공시 API</td>
+    <td>금리·기간·한도를 공식 공시 데이터로 받기 위해</td>
+  </tr>
+  <tr>
+    <td>OpenAI API</td>
+    <td>사용자의 실제 소비 데이터를<br />근거로 대화형 답변을 주기 위해</td>
+  </tr>
+</table>
 
 **🔧 트러블슈팅**
 
@@ -886,33 +1318,75 @@ flowchart LR
 
 **사용한 API**
 
-| API | 용도 |
-|:---|:---|
-| 식품안전나라<br />조리식품 레시피 DB<br />(식약처 공공데이터) | 레시피명·재료·조리<br />단계(최대 20단계)·영양정보 5종·저감 조리 팁 |
-| Kakao 로그인 API | 카카오 액세스 토큰으로<br />사용자 조회 후 자체 JWT 발급 |
-| 자체 Flask 추천 API<br />`/recommend`<br />`/details/{id}` | Spring Boot가 WebClient로<br />호출해 추천 결과를 앱에 전달 |
+<table>
+  <tr>
+    <th align="left" width="740">API</th>
+    <th align="left" width="660">용도</th>
+  </tr>
+  <tr>
+    <td>식품안전나라 조리식품 레시피 DB (식약처 공공데이터)</td>
+    <td>레시피명·재료·조리<br />단계(최대 20단계)·영양정보 5종·저감 조리 팁</td>
+  </tr>
+  <tr>
+    <td>Kakao 로그인 API</td>
+    <td>카카오 액세스 토큰으로<br />사용자 조회 후 자체 JWT 발급</td>
+  </tr>
+  <tr>
+    <td>자체 Flask 추천 API<br /><code>/recommend</code><br /><code>/details/{id}</code></td>
+    <td>Spring Boot가 WebClient로<br />호출해 추천 결과를 앱에 전달</td>
+  </tr>
+</table>
 
 <details>
 <summary><b>기술 스택 상세</b></summary>
 
 <br />
 
-| 구분 | 기술 |
-|:---|:---|
-| AI | Python · Flask · pandas<br />scikit-learn (TF-IDF, KMeans) |
-| Backend | Java 17 · Spring Boot 3.5<br />Spring Security · JPA · MySQL · JWT<br />WebClient · OpenCSV · springdoc |
-| App | Flutter · Kakao 로그인 SDK |
+<table>
+  <tr>
+    <th align="left" width="291">구분</th>
+    <th align="left" width="1109">기술</th>
+  </tr>
+  <tr>
+    <td>AI</td>
+    <td>Python · Flask · pandas<br />scikit-learn (TF-IDF, KMeans)</td>
+  </tr>
+  <tr>
+    <td>Backend</td>
+    <td>Java 17 · Spring Boot 3.5<br />Spring Security · JPA · MySQL · JWT<br />WebClient · OpenCSV · springdoc</td>
+  </tr>
+  <tr>
+    <td>App</td>
+    <td>Flutter · Kakao 로그인 SDK</td>
+  </tr>
+</table>
 
 </details>
 
 **🤔 왜 이 기술을 썼나**
 
-| 기술 | 선택 이유 |
-|:---|:---|
-| 비지도 학습<br />(TF-IDF + KMeans) | 레시피에 "비슷한 레시피" 정답 라벨이 없어,<br />재료 구성만으로 묶을 수 있는 방법이 필요해서 |
-| Flask 분리 | 모델은 Python<br />생태계(pandas, scikit-learn)로 만들고,<br />앱 API는 Spring에 두기 위해 |
-| Spring Boot +<br />WebClient | 추천 서버 호출을 비동기로 하고,<br />실패해도 앱 API가 함께 죽지 않게 |
-| Kakao 로그인 | 앱 사용자가 가입 없이 바로 쓰도록 |
+<table>
+  <tr>
+    <th align="left" width="570">기술</th>
+    <th align="left" width="830">선택 이유</th>
+  </tr>
+  <tr>
+    <td>비지도 학습 (TF-IDF + KMeans)</td>
+    <td>레시피에 "비슷한 레시피" 정답 라벨이 없어,<br />재료 구성만으로 묶을 수 있는 방법이 필요해서</td>
+  </tr>
+  <tr>
+    <td>Flask 분리</td>
+    <td>모델은 Python<br />생태계(pandas, scikit-learn)로 만들고,<br />앱 API는 Spring에 두기 위해</td>
+  </tr>
+  <tr>
+    <td>Spring Boot + WebClient</td>
+    <td>추천 서버 호출을 비동기로 하고,<br />실패해도 앱 API가 함께 죽지 않게</td>
+  </tr>
+  <tr>
+    <td>Kakao 로그인</td>
+    <td>앱 사용자가 가입 없이 바로 쓰도록</td>
+  </tr>
+</table>
 
 **🔧 트러블슈팅**
 
@@ -964,14 +1438,14 @@ flowchart LR
 
 <table>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Kubernetes-111827?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
 
 <sub>선언한 상태대로 컨테이너를<br />배치·복구·확장하는<br />오케스트레이터</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 장애 난 Pod를 사람 없이 다시 띄우고,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;어디서든 같은 매니페스트로 재현<br />
 👎 학습 곡선이 높고 컨트롤 플레인<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;자체가 비용 (EKS 시간당 $0.10)<br />
@@ -980,14 +1454,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Argo_CD-111827?style=for-the-badge&logo=argo&logoColor=EF7B4D" alt="Argo CD" />
 
 <sub>Git에 적힌 상태와 클러스터를<br />계속 맞춰 주는 GitOps<br />컨트롤러 (+ Helm 차트)</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 배포 기록이 커밋으로 남고 롤백은 <code>git revert</code> 한 번<br />
 👎 앱·설정 저장소가 나뉘어 관리<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;포인트와 배포 키 설계가 늘어남<br />
@@ -996,14 +1470,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Terraform-111827?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" />
 
 <sub>클라우드 리소스를 코드로<br />선언하고 plan → apply로<br />적용하는 IaC 도구</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 같은 환경을 반복해서 만들고<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;지울 수 있어 비용 관리에 유리<br />
 👎 state 잠금·유실 관리가<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;필요하고 삭제 순서 의존성이 있음<br />
@@ -1012,14 +1486,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Istio-111827?style=for-the-badge&logo=istio&logoColor=466BB0" alt="Istio" />
 
 <sub>앱 수정 없이 서비스 간<br />통신을 암호화·라우팅하는<br />서비스 메시 (ambient 모드)</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 sidecar 없이 노드 단위로 붙어 메모리가 훨씬 적음<br />
 👎 L7 기능은 waypoint를 붙인 곳에서만,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HBONE 15008 포트 개방 필요<br />
@@ -1028,14 +1502,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/KEDA_%C2%B7_Redis_Streams-111827?style=for-the-badge&logo=redis&logoColor=FF4438" alt="KEDA · Redis Streams" />
 
 <sub>큐 길이 같은 외부 지표로<br />Pod를 0개까지 늘리고 줄이는<br />오토스케일러 + 로그형 큐</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 작업이 없으면 워커 0개, 쌓이면 자동 확장<br />
 👎 0 → 1 기동 시간만큼 첫 작업이 늦어짐<br />
@@ -1044,14 +1518,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Prometheus_%C2%B7_Grafana-111827?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus · Grafana" />
 
 <sub>지표 수집·알림(Prometheus),<br />대시보드(Grafana), 로그(Loki),<br />장애 주입(Chaos Mesh)</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 사람이 보러 가기 전에 장애를 알고,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;알림을 실험으로 검증 가능<br />
 👎 지표만 많으면 정작 장애를 못 잡는 알림이 생김<br />
@@ -1060,14 +1534,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
 
 <sub>앱과 실행 환경을 이미지로<br />묶어 어디서나 같게<br />실행하는 컨테이너 플랫폼</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 DB 같은 의존 서비스를 명령 한 줄로 띄움<br />
 👎 이미지가 크면 빌드·전송이 느려지고<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;데이터는 볼륨으로 따로 관리<br />
@@ -1076,14 +1550,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/PM2-111827?style=for-the-badge&logo=pm2&logoColor=2B037A" alt="PM2" />
 
 <sub>Node.js 프로세스를<br />데몬으로 띄우고 죽으면<br />다시 살리는 프로세스 매니저</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 서버 한 대 규모에서 쿠버네티스 없이 가볍게 운영<br />
 👎 단일 서버 장애에 무력하고 cluster<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;모드에서 cron이 중복 실행될 수 있음<br />
@@ -1092,14 +1566,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
 
 <sub>push·PR·스케줄에 맞춰<br />워크플로를 실행하는<br />GitHub 내장 CI/CD</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 OIDC로 장기 액세스 키 없이 AWS에 배포<br />
 👎 GPU·대용량 작업은 기본 러너에서 어려움<br />
@@ -1108,14 +1582,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
 
 <sub>Git 연결만으로<br />빌드·배포·CDN까지 해<br />주는 프론트엔드 호스팅</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 서버 관리 없이 push마다 자동 배포<br />
 👎 오래 도는 서버·상태 저장 작업에는 맞지 않음<br />
@@ -1129,14 +1603,14 @@ flowchart LR
 
 <table>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Node.js_%C2%B7_Express-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js · Express" />
 
 <sub>이벤트 루프 기반<br />비동기 JS 런타임 +<br />최소한의 웹 프레임워크</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 가볍고 빠르게 JSON API를 만들 수 있음<br />
 👎 구조를 강제하지 않아 규칙을 직접 정해야 함<br />
@@ -1145,14 +1619,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/NestJS_%C2%B7_Prisma-111827?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS · Prisma" />
 
 <sub>모듈·DI 구조를 강제하는<br />TS 프레임워크 + 스키마<br />기반 타입 안전 ORM</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 팀 프로젝트에서 구조가 통일되고<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DB와 코드 타입이 어긋나지 않음<br />
 👎 보일러플레이트가 많아 작은 서비스엔 무거움<br />
@@ -1161,14 +1635,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Spring_Boot-111827?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
 
 <sub>자동 설정·내장<br />서버로 바로 실행되는<br />Java 백엔드 프레임워크</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 타입·트랜잭션·테스트가<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;탄탄해 규칙 많은 도메인에 적합<br />
 👎 기동이 느리고 메모리를 많이 씀<br />
@@ -1177,14 +1651,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/JWT-111827?style=for-the-badge&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
 
 <sub>서명된 토큰으로 서버가 세션<br />없이 요청을 인증하는 방식</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 서버가 상태를 갖지 않아 확장이 쉬움<br />
 👎 발급한 토큰을 중간에 취소하기 어려움<br />
@@ -1193,14 +1667,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Firebase-111827?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
 
 <sub>iOS·Android에 API<br />하나로 푸시를 보내는 FCM</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 플랫폼별 푸시 서버를 따로 다루지 않아도 됨<br />
 👎 토큰 변경·다중 계정에서 중복·누락이 생기기 쉬움<br />
@@ -1209,14 +1683,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/MQTT-111827?style=for-the-badge&logo=mqtt&logoColor=660066" alt="MQTT" />
 
 <sub>브로커를 사이에 두고<br />토픽으로 발행·구독하는<br />경량 메시징 프로토콜</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 저사양 기기·불안정한 네트워크에 적합<br />
 👎 브로커가 단일 장애 지점, 메시지 스키마는 직접 설계<br />
@@ -1230,14 +1704,14 @@ flowchart LR
 
 <table>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
 
 <sub>JSON 형태 문서를 스키마<br />없이 저장하는 문서형 DB</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 필드가 제각각인 데이터를 그대로<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;담고 배열을 원자적으로 갱신<br />
 👎 조인이 약하고 정합성을 코드에서 지켜야 함<br />
@@ -1246,14 +1720,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/PostgreSQL_%C2%B7_pgvector-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL · pgvector" />
 
 <sub>트랜잭션이 강한 관계형 DB<br />+ 임베딩 유사도 검색 확장</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 업무 데이터와 벡터 검색을 DB 하나로 처리<br />
 👎 대규모 벡터 검색은 별도 튜닝 필요<br />
@@ -1262,14 +1736,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/MySQL_%C2%B7_H2-111827?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL · H2" />
 
 <sub>널리 쓰는 관계형 DB +<br />테스트용 인메모리 DB</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 JPA와 쓰기 쉽고 H2로 테스트가 빠름<br />
 👎 운영 DB와 H2의 SQL 차이로<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;놓치는 문제가 생길 수 있음<br />
@@ -1283,14 +1757,14 @@ flowchart LR
 
 <table>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangGraph" />
 
 <sub>LLM 호출을 노드·엣지로<br />이어 상태 있는 그래프로<br />실행하는 프레임워크</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 단계마다 검사·재시도를 넣기 쉬움<br />
 👎 단계가 늘수록 호출 수·지연·비용 증가<br />
@@ -1299,14 +1773,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/LiteLLM-111827?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="LiteLLM" />
 
 <sub>여러 LLM을 OpenAI 호환 API<br />하나로 묶는 AI 게이트웨이</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 코드 수정 없이 모델 전환·예산·캐시 관리<br />
 👎 모든 호출의 경로라 장애 지점이 하나 늘어남<br />
@@ -1315,14 +1789,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/vLLM_%C2%B7_QLoRA-111827?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="vLLM · QLoRA" />
 
 <sub>고처리량 LLM 추론 서버<br />+ 4bit 모델에 어댑터만<br />학습하는 파인튜닝</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 큰 모델을 단일 GPU에서 학습·서비스<br />
 👎 GPU는 놀아도 비용, 작은 모델은 품질·지연 손해<br />
@@ -1331,14 +1805,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Gemini_%C2%B7_OpenAI_API-111827?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini · OpenAI API" />
 
 <sub>텍스트·이미지로 생성·추출을<br />하는 상용 LLM API</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 직접 학습 없이 OCR·대화 기능을 빠르게 붙임<br />
 👎 없는 값을 지어낼 수 있어 규칙 검증 필요<br />
@@ -1347,14 +1821,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/scikit--learn_%C2%B7_Flask-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn · Flask" />
 
 <sub>전통 ML 라이브러리 +<br />가벼운 Python 웹 프레임워크</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 라벨 없이 비슷한 데이터끼리 묶고 바로 API로 노출<br />
 👎 KMeans는 k를 직접 정해야<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;하고 군집 안 순위는 따로 필요<br />
@@ -1368,14 +1842,14 @@ flowchart LR
 
 <table>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/ESP32_%C2%B7_HX711-111827?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32 · HX711" />
 
 <sub>Wi-Fi 내장 마이크로컨트롤러<br />+ 로드셀용 24bit ADC</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 저렴하고 Wi-Fi로 클라우드 브로커에 바로 연결<br />
 👎 센서 값이 흔들려 필터링 필수, 메모리가 작음<br />
@@ -1384,14 +1858,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/Flutter-111827?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" />
 
 <sub>Dart 코드 하나로 iOS·Android<br />앱을 만드는 UI 프레임워크</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 앱 두 개를 코드 하나로 유지보수<br />
 👎 스토어 결제·광고는 플랫폼별<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;정책을 따로 신경 써야 함<br />
@@ -1400,14 +1874,14 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="34%" valign="top">
+<td width="480" valign="top">
 
 <img src="https://img.shields.io/badge/React_%C2%B7_TypeScript-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React · TypeScript" />
 
 <sub>컴포넌트 기반 UI +<br />정적 타입 (Vite 번들러)</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="920" valign="top">
 
 👍 API 응답 구조를 타입으로<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;고정해 화면·서버 불일치를 줄임<br />
 👎 상태 관리·라우팅 구조를 직접 골라야 함<br />
