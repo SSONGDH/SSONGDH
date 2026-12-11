@@ -47,37 +47,37 @@
     <td align="center">2026.11.25</td>
   </tr>
   <tr>
-    <td>2026 세종대학교 창업아이템 경진대회</td>
+    <td>2026 세종대학교<br />창업아이템 경진대회</td>
     <td align="center"><b>대상</b></td>
     <td>세종대학교</td>
     <td align="center">2026.10.20</td>
   </tr>
   <tr>
-    <td>사물인터넷 혁신융합대학 In-Jeju Challenge</td>
+    <td>사물인터넷 혁신융합대학<br />In-Jeju Challenge</td>
     <td align="center"><b>대상</b></td>
     <td>제주특별자치도</td>
     <td align="center">2026.08.06</td>
   </tr>
   <tr>
-    <td>WITHUS 프로그램 SMART Tournament</td>
+    <td>WITHUS 프로그램<br />SMART Tournament</td>
     <td align="center"><b>대상</b></td>
-    <td>사물인터넷 혁신융합대학사업단</td>
+    <td>사물인터넷<br />혁신융합대학사업단</td>
     <td align="center">2026.07.16</td>
   </tr>
   <tr>
     <td>제21회 창의설계경진대회</td>
     <td align="center"><b>대상</b></td>
-    <td>세종대학교 소프트웨어중심대학사업단</td>
+    <td>세종대학교<br />소프트웨어중심대학사업단</td>
     <td align="center">2026.06.12</td>
   </tr>
   <tr>
-    <td>세종대학교 제13회 SW·AI 해커톤</td>
+    <td>세종대학교 제13회<br />SW·AI 해커톤</td>
     <td align="center"><b>은상</b></td>
     <td>세종대학교</td>
     <td align="center">2025.12.24</td>
   </tr>
   <tr>
-    <td>세종대학교 제12회 SW·AI 해커톤</td>
+    <td>세종대학교 제12회<br />SW·AI 해커톤</td>
     <td align="center"><b>장려상</b></td>
     <td>세종대학교</td>
     <td align="center">2025.06.26</td>
@@ -90,9 +90,9 @@
 
 | 연도 | 활동 | 내용 |
 |:---:|:---|:---|
-| 2026 | SV Excellence in Technology & Operations Program | San Jose State University 해외연수 **수료** |
-| 2026 | 세종대학교 컴퓨터공학과 조교 | 기초코딩 과목 조교 · 고급프로그래밍활용 과목 조교 · **총괄조교** (1년) |
-| 2025 | 세종대학교 컴퓨터공학과 조교 | 기초코딩 과목 실습조교 (1년) · C++ 과목 조교 (6개월) |
+| 2026 | SV Excellence in Technology<br />& Operations Program | San Jose State University<br />해외연수 **수료** |
+| 2026 | 세종대학교 컴퓨터공학과 조교 | 기초코딩 과목 조교<br />고급프로그래밍활용 과목 조교<br />**총괄조교** (1년) |
+| 2025 | 세종대학교 컴퓨터공학과 조교 | 기초코딩 과목 실습조교 (1년)<br />C++ 과목 조교 (6개월) |
 | 2025 | 세종대학교 컴퓨터공학과 학생회 | 사무차장 |
 | 2024 | 제주도 국토대장정 | **수료** |
 | 2024 | 세종대학교 컴퓨터공학과 학생회 | 사무부장 |
@@ -105,12 +105,12 @@
 
 | Project | 소개 | 내 역할 | 핵심 수치 | 구분 |
 |:---|:---|:---|:---|:---:|
-| **CareerPilot** | 채용공고 수집부터 자소서 초안·검증·알림까지 자동화하는 취업 플랫폼 | 기획 · 백엔드 · AI · 인프라 (1인) | GitOps 배포 **41초** · 검색 Recall@5 **0.48→0.71** · AWS **68개** 리소스 | 개인 프로젝트 |
-| **XROSS** | 무인점포 미결제 탐지 통합 관제 시스템 | 팀장 · IoT · POS 연동 · 결제 비교 | 행동 인식 **96.7%** · 교차검증 **95.0%** · 지연 **2.6초** | 캡스톤디자인 |
-| **PASSTIME** | 세종대 교내 행사 입장권·참가비 관리 앱 | 백엔드 (1인) | 사용자 **108명** · 참가 이력 **53건** · 단체 **4곳** | 운영 중 |
-| **Congraduation** | 세종대학교 졸업인증 사이트 | 프론트엔드 · 백엔드(공학인증·이수체계도·인증) | 월 로그인 방문자 **110명** · 누적 **135명** | 운영 중 |
-| **FinCue** | 소비 분석 기반 금융상품·카드 추천 서비스 | 백엔드 | 금융상품 최대 **900건** · 카드 최대 **1,000건** 동기화 | 백엔드 |
-| **나만의 냉장고** | 비지도 학습 기반 레시피 추천 앱 | 백엔드 · AI 추천 | 레시피 **1,132개** · 재료 **1,524개** · 군집 **10개** | 팀 프로젝트 |
+| **CareerPilot** | 채용공고 수집부터<br />자소서 초안·검증·알림까지<br />자동화하는 취업 플랫폼 | 기획 · 백엔드<br />AI · 인프라 (1인) | GitOps 배포 **41초**<br />검색 Recall@5 **0.48→0.71**<br />AWS 리소스 **68개** | 개인<br />프로젝트 |
+| **XROSS** | 무인점포 미결제 탐지<br />통합 관제 시스템 | 팀장 · IoT<br />POS 연동 · 결제 비교 | 행동 인식 **96.7%**<br />교차검증 **95.0%**<br />지연 **2.6초** | 캡스톤디자인 |
+| **PASSTIME** | 세종대 교내 행사<br />입장권·참가비 관리 앱 | 백엔드 (1인) | 사용자 **108명**<br />참가 이력 **53건**<br />단체 **4곳** | 운영 중 |
+| **Congraduation** | 세종대학교<br />졸업인증 사이트 | 프론트엔드 · 백엔드<br />(공학인증·이수체계도·인증) | 월 로그인 방문자 **110명**<br />누적 방문자 **135명** | 운영 중 |
+| **FinCue** | 소비 분석 기반<br />금융상품·카드 추천 서비스 | 백엔드 | 금융상품 최대 **900건**<br />카드 최대 **1,000건** 동기화 | 백엔드 |
+| **나만의 냉장고** | 비지도 학습 기반<br />레시피 추천 앱 | 백엔드 · AI 추천 | 레시피 **1,132개**<br />재료 **1,524개**<br />군집 **10개** | 팀<br />프로젝트 |
 
 <br />
 
@@ -214,14 +214,14 @@ flowchart LR
 
 | 기술 | 선택 이유 |
 |:---|:---|
-| Spring Boot + Python 분리 | API·트랜잭션은 Spring, LLM·ML 생태계는 Python이 강해서 나눴고, 둘은 Redis Streams 큐로만 연결 |
-| kind → EC2 스팟 k3s → EKS 검증 | 개인 PC 메모리 10GB 안에서 매일 쓰는 서비스를 돌려야 했음. 운영은 하루 약 1,500원인 스팟 k3s, EKS는 컨트롤 플레인 비용 때문에 검증할 때만 |
+| Spring Boot + Python 분리 | API·트랜잭션은 Spring,<br />LLM·ML 생태계는 Python이 강해서 나눴고,<br />둘은 Redis Streams 큐로만 연결 |
+| kind → EC2 스팟 k3s → EKS 검증 | 개인 PC 메모리 10GB 안에서 매일 쓰는 서비스를 돌려야 했음.<br />운영은 하루 약 1,500원인 스팟 k3s,<br />EKS는 컨트롤 플레인 비용 때문에 검증할 때만 |
 | Argo CD + 별도 GitOps 저장소 | 손 배포 4.5~5.6분을 없애고, 배포 기록을 커밋으로 남기며, 롤백을 `git revert` 한 번으로 |
 | Istio ambient | 남은 메모리 1.9GB로는 sidecar 40개(2~4GB)를 감당할 수 없어서 |
 | KEDA + Redis Streams | 큐가 비어도 워커 6개가 늘 떠 있었음. 작업이 있을 때만 켜지게 |
-| Terraform (NAT 없음) | AWS 환경을 필요할 때만 띄웠다 내리기 위해. NAT 게이트웨이(월 약 $32) 대신 S3 엔드포인트 |
+| Terraform (NAT 없음) | AWS 환경을 필요할 때만 띄웠다 내리기 위해.<br />NAT 게이트웨이(월 약 $32) 대신 S3 엔드포인트 |
 | LiteLLM AI Gateway | 모델 별칭·자동 대체·예산·캐시를 코드 밖 한 곳에서 관리 |
-| Prometheus · Loki(Alloy) | 실패해도 기록이 남지 않던 작업을 알림으로 잡기 위해. Promtail은 지원 종료라 Alloy 채택 |
+| Prometheus · Loki(Alloy) | 실패해도 기록이 남지 않던 작업을 알림으로 잡기 위해.<br />Promtail은 지원 종료라 Alloy 채택 |
 
 **🔧 트러블슈팅**
 
@@ -316,8 +316,8 @@ flowchart LR
 |:---|:---|
 | 과목 · 기간 | 2026-1 세종대학교 캡스톤디자인 · 2026.03.03 ~ 2026.06.19 (16주) |
 | 팀 | X-IV (4명) · 협력기업 씨에스리 |
-| 내 역할 | **팀장** · POS 연동 · 무게 센서·경고음 IoT · 결제 비교 로직 · 학습 데이터 수집·라벨링 |
-| 수상 | 대상 4회: 창의설계경진대회 · WITHUS SMART Tournament · In-Jeju Challenge(도지사상) · 세종대학교 창업아이템 경진대회<br />AI·SW 인재 페스티벌 우수작품 경진대회 한국정보과학회장상<br />세종 U&amp;I 페스티벌 캡스톤디자인 경진대회 우수상 |
+| 내 역할 | **팀장** · POS 연동 · 무게 센서·경고음 IoT<br />결제 비교 로직 · 학습 데이터 수집·라벨링 |
+| 수상 | 대상 4회: 창의설계경진대회 · WITHUS SMART Tournament<br />In-Jeju Challenge(도지사상) · 세종대학교 창업아이템 경진대회<br />AI·SW 인재 페스티벌 우수작품 경진대회 한국정보과학회장상<br />세종 U&amp;I 페스티벌 캡스톤디자인 경진대회 우수상 |
 
 ```mermaid
 flowchart LR
@@ -391,8 +391,8 @@ AI는 감지와 후보 생성만 맡고, 최종 미결제 판정은 서버가 �
 |:---|:---|
 | Edge AI | Jetson Orin Nano · YOLOv8 + ByteTrack · TSM / ResNet50 · TensorRT FP16 · OpenCV |
 | IoT | ESP32 · HX711 로드셀 · DFPlayer Mini · MQTT (HiveMQ Cloud) |
-| Backend | NestJS 11 · TypeScript · Prisma · PostgreSQL · JWT / Passport · Swagger · SSE · FCM |
-| Frontend | React 19 · Vite · Tailwind CSS 4 · TanStack Query · Zustand · Turborepo · React Native |
+| Backend | NestJS 11 · TypeScript · Prisma<br />PostgreSQL · JWT / Passport<br />Swagger · SSE · FCM |
+| Frontend | React 19 · Vite · Tailwind CSS 4<br />TanStack Query · Zustand<br />Turborepo · React Native |
 | Streaming · POS | WebRTC 실시간 CCTV · React + Vite POS 목업 |
 
 </details>
@@ -401,11 +401,11 @@ AI는 감지와 후보 생성만 맡고, 최종 미결제 판정은 서버가 �
 
 | 기술 | 선택 이유 |
 |:---|:---|
-| ESP32 + HX711 | Wi-Fi가 내장된 저가 보드라 매대마다 붙이기 쉽고, HX711(24bit ADC)로 로드셀의 작은 무게 변화까지 읽을 수 있어서 |
-| MQTT (HiveMQ Cloud, TLS) | 센서·경고음 장치·서버가 서로를 몰라도 토픽으로만 연결되고, 브로커를 직접 운영하지 않아도 돼서 |
+| ESP32 + HX711 | Wi-Fi가 내장된 저가 보드라 매대마다 붙이기 쉽고,<br />HX711(24bit ADC)로 로드셀의 작은 무게 변화까지 읽을 수 있어서 |
+| MQTT (HiveMQ Cloud, TLS) | 센서·경고음 장치·서버가 서로를 몰라도 토픽으로만 연결되고,<br />브로커를 직접 운영하지 않아도 돼서 |
 | DFPlayer Mini | 서버가 MQTT로 트랙 번호만 보내면 매장에서 바로 경고음을 낼 수 있어서 |
 | POS 목업 웹 | 실제 POS 연동 전에 결제 데이터가 서버 판정까지 흐르는지 먼저 검증하기 위해 |
-| 최종 판정은 서버에서 | AI는 감지와 후보만, 미결제 판정은 센서·결제 데이터를 함께 본 서버가 내리게 해 AI 오탐이 그대로 알림이 되지 않게 |
+| 최종 판정은 서버에서 | AI는 감지와 후보만 맡고,<br />미결제 판정은 센서·결제 데이터를 함께 본 서버가 내려<br />AI 오탐이 그대로 알림이 되지 않게 |
 
 **🔧 트러블슈팅**
 
@@ -523,10 +523,10 @@ flowchart LR
 
 | 구분 | 기술 |
 |:---|:---|
-| Backend | Node.js · Express · MongoDB / Mongoose · JWT · Multer · node-cron · Firebase Admin · Gemini API |
+| Backend | Node.js · Express · MongoDB / Mongoose<br />JWT · Multer · node-cron<br />Firebase Admin · Gemini API |
 | Infra | Docker · PM2 · GitHub Webhook |
 | App | Flutter (iOS / Android) · NFC · FCM |
-| Monetization | Google AdMob (`google_mobile_ads`) · In-App Purchase (`in_app_purchase`) · 월간 정기 구독 |
+| Monetization | Google AdMob (`google_mobile_ads`)<br />In-App Purchase (`in_app_purchase`)<br />월간 정기 구독 |
 
 </details>
 
@@ -534,11 +534,11 @@ flowchart LR
 
 | 기술 | 선택 이유 |
 |:---|:---|
-| Node.js + Express | 혼자 앱 백엔드를 빠르게 만들고 자주 바꿔야 했고, 앱과 주고받는 데이터가 전부 JSON이라서 |
-| MongoDB | 행사마다 필드가 다른 티켓·납부 데이터를 그대로 담고, 알림 발송 기록 같은 배열을 원자적으로 갱신할 수 있어서 |
+| Node.js + Express | 혼자 앱 백엔드를 빠르게 만들고 자주 바꿔야 했고,<br />앱과 주고받는 데이터가 전부 JSON이라서 |
+| MongoDB | 행사마다 필드가 다른 티켓·납부 데이터를 그대로 담고,<br />알림 발송 기록 같은 배열을 원자적으로 갱신할 수 있어서 |
 | 세종대 SSO → 자체 JWT | 학생 인증은 학교 계정으로 하되, 요청마다 학교 포털에 의존하지 않기 위해 |
 | Firebase Cloud Messaging | iOS·Android 푸시를 API 하나로 보내기 위해 |
-| Gemini (멀티모달) | 납부 증빙 캡처는 은행·앱마다 화면이 달라, 이미지에서 금액·받는 사람·날짜를 읽는 데 OCR 규칙보다 유연해서 |
+| Gemini (멀티모달) | 납부 증빙 캡처는 은행·앱마다 화면이 달라,<br />이미지에서 금액·받는 사람·날짜를 읽는 데 OCR 규칙보다 유연해서 |
 | node-cron | 1분 단위 행사 알림과 만료 데이터 정리를 별도 서버 없이 돌리기 위해 |
 | Docker + PM2 + Webhook | 서버 한 대 규모에서 쿠버네티스 없이 무중단 재시작과 자동 배포를 하기 위해 |
 
@@ -632,7 +632,7 @@ flowchart LR
 
 | 구분 | 기술 |
 |:---|:---|
-| Backend | Java 17 · Spring Boot 3.5 · Spring Data JPA · H2 · Validation · springdoc(Swagger) · JWT |
+| Backend | Java 17 · Spring Boot 3.5<br />Spring Data JPA · H2 · Validation<br />springdoc(Swagger) · JWT |
 | Frontend | React 19 · TypeScript · Vite · React Router 7 · Tailwind CSS 4 |
 | Infra | Vercel |
 
@@ -642,7 +642,7 @@ flowchart LR
 
 | 기술 | 선택 이유 |
 |:---|:---|
-| Spring Boot + JPA | 졸업요건·공학인증 규칙이 학과·입학연도마다 달라, 타입과 단위 테스트로 규칙을 지키기 위해 |
+| Spring Boot + JPA | 졸업요건·공학인증 규칙이 학과·입학연도마다 달라,<br />타입과 단위 테스트로 규칙을 지키기 위해 |
 | 엑셀(xlsx) 업로드 | 학생이 학교 포털에서 받는 기이수성적 파일을 그대로 올리면 되도록. 별도 입력 없이 |
 | React + TypeScript + Vite | 판정 결과 구조가 복잡해 API 응답을 타입으로 고정하기 위해 |
 | JWT + 폐기 목록 | 무상태 인증을 유지하면서 로그아웃은 즉시 반영하기 위해 |
@@ -748,7 +748,7 @@ flowchart LR
 
 | 구분 | 기술 |
 |:---|:---|
-| Backend | Java 17 · Spring Boot 3.5.7 · Spring Security · OAuth2 Client · JWT · RestTemplate · springdoc(Swagger) |
+| Backend | Java 17 · Spring Boot 3.5.7<br />Spring Security · OAuth2 Client · JWT<br />RestTemplate · springdoc(Swagger) |
 | Database | MongoDB (Spring Data MongoDB) · H2 |
 | External API | 금융감독원 finlife API · 카드 데이터 API · OpenAI API · Kakao API |
 
@@ -863,7 +863,7 @@ flowchart LR
 | 구분 | 기술 |
 |:---|:---|
 | AI | Python · Flask · pandas · scikit-learn (TF-IDF, KMeans) |
-| Backend | Java 17 · Spring Boot 3.5 · Spring Security · JPA · MySQL · JWT · WebClient · OpenCSV · springdoc |
+| Backend | Java 17 · Spring Boot 3.5<br />Spring Security · JPA · MySQL · JWT<br />WebClient · OpenCSV · springdoc |
 | App | Flutter · Kakao 로그인 SDK |
 
 </details>
@@ -872,7 +872,7 @@ flowchart LR
 
 | 기술 | 선택 이유 |
 |:---|:---|
-| 비지도 학습 (TF-IDF + KMeans) | 레시피에 "비슷한 레시피" 정답 라벨이 없어, 재료 구성만으로 묶을 수 있는 방법이 필요해서 |
+| 비지도 학습 (TF-IDF + KMeans) | 레시피에 "비슷한 레시피" 정답 라벨이 없어,<br />재료 구성만으로 묶을 수 있는 방법이 필요해서 |
 | Flask 분리 | 모델은 Python 생태계(pandas, scikit-learn)로 만들고, 앱 API는 Spring에 두기 위해 |
 | Spring Boot + WebClient | 추천 서버 호출을 비동기로 하고, 실패해도 앱 API가 함께 죽지 않게 |
 | Kakao 로그인 | 앱 사용자가 가입 없이 바로 쓰도록 |
