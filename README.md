@@ -195,6 +195,10 @@
     <th align="center" width="178">취득</th>
   </tr>
   <tr>
+    <td>정보처리기사</td>
+    <td align="center">2026</td>
+  </tr>
+  <tr>
     <td>AWS Certified Solutions Architect – Associate (SAA)</td>
     <td align="center">2026</td>
   </tr>
@@ -204,7 +208,7 @@
   </tr>
   <tr>
     <td>정보처리기능사</td>
-    <td align="center">2023</td>
+    <td align="center">2022</td>
   </tr>
   <tr>
     <td>네트워크관리사 2급</td>
