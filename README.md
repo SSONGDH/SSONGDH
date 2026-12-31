@@ -38,7 +38,7 @@
     <td>2026 WE-Meet 프로젝트</td>
     <td align="center"><b>한국연구재단<br />이사장상</b></td>
     <td>교육부 첨단분야<br />혁신융합대학사업(COSS)</td>
-    <td align="center">2026.12</td>
+    <td align="center">2026.12.30</td>
   </tr>
   <tr>
     <td>[2026 제5회 세종 U&amp;I 페스티벌]<br />캡스톤디자인 경진대회</td>
